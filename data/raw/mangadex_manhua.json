@@ -121,7 +121,8 @@
         "rating": "safe",
         "official_en_link": "https://tapas.io/series/beware-the-villainess/info",
         "raw_link": "https://page.kakao.com/home?seriesId=54439672",
-        "cover_art_id": "13cf72b3-03cf-46f1-b30c-b08d33db8704.jpg"
+        "cover_art_id": "2653683e-1c5c-4d18-9edd-98bb33b3bd8d.png",
+        "updated_at": "2026-11-10T03:58:44+00:00"
     },
     {
         "id": "14569f2f-f66a-4c67-ac7f-a37823a0fa23",
@@ -147,13 +148,13 @@
             "Adaptation",
             "Full Color"
         ],
-        "status": "completed",
+        "status": "hiatus",
         "year": 2020,
         "rating": "safe",
         "official_en_link": "https://tapas.io/series/villains-are-destined-to-die/info",
         "raw_link": "https://page.kakao.com/content/54845189",
         "cover_art_id": "622ee7fa-b3fc-423d-85ad-7ecfaea85bef.png",
-        "updated_at": "2026-10-15T15:16:42+00:00"
+        "updated_at": "2026-11-09T22:45:43+00:00"
     },
     {
         "id": "4a973243-952e-44d7-a50f-883b4b7c9cc2",
@@ -194,6 +195,7 @@
         "id": "d993f789-e7e5-4832-92fd-37614220b427",
         "title": "The Skeleton Soldier Failed to Defend the Dungeon",
         "alt_titles": [
+            "The Skeleton Soldier Failed to Defend the Dungeon",
             "Skeleton Soldier Couldn't Protect the Dungeon",
             "Skeleton Soldier"
         ],
@@ -215,7 +217,8 @@
         "rating": "safe",
         "official_en_link": null,
         "raw_link": "https://page.kakao.com/home?seriesId=51328791",
-        "cover_art_id": "7e02ac66-1ac9-4eac-bc05-a264222ca87b.png"
+        "cover_art_id": "07c0b2cc-2d60-4518-908c-73525edc77d7.jpg",
+        "updated_at": "2026-11-11T22:12:08+00:00"
     },
     {
         "id": "73bc69fa-9ba9-4533-a243-ebc11651339f",
@@ -1155,8 +1158,8 @@
         "rating": "safe",
         "official_en_link": "https://tapas.io/series/solo-glitch-player/info",
         "raw_link": "https://page.kakao.com/home?seriesId=54748024",
-        "cover_art_id": "36eb5233-d723-47d8-96a9-1cbab64e2851.jpg",
-        "updated_at": "2026-05-02T22:40:28+00:00"
+        "cover_art_id": "86c4b7db-1b91-4b31-a4b0-0b5f618f2337.jpg",
+        "updated_at": "2026-11-13T00:12:55+00:00"
     },
     {
         "id": "3f1453fb-9dac-4aca-a2ea-69613856c952",
@@ -1493,13 +1496,13 @@
         "id": "eb8e951d-86d8-41c4-83e3-334c952c60bb",
         "title": "A Tender Heart: The Story of How I Became a Duke's Maid",
         "alt_titles": [
-            "Nalgeot: Gongjakgaui Hanyeoro Binguihaetseumnida",
+            "A Tender Heart: The Story of How I Became a Duke's Maid",
             "Sincerely: I Became a Duke's Maid",
             "A Tender Heart",
             "Sincerely, I Became a Duke's Maid",
             "Unripened: I Became the Maid of the Duke's Family"
         ],
-        "description": "I woke up one day inside the story of a novel as the maid of the disgraced Duke and side character, Alejandro Quillo Vel Laviti. Will Alejandro’s fate change with the my appearance as a new ‘extra’ character? What is the truth behind his cursed mark?",
+        "description": "Liandro was stricken with a hideous curse at a young age, shunned by his family and rejected by the only people he ever loved. As the supporting character in a novel, he’s doomed to a role of misery and loneliness. That is, until a sympathetic reader is suddenly transported into this fictional world as his lowly maid, determined to change his fate! Can Evelina break Liandro free of his wretched destiny and help him find true love after all?",
         "tags": [
             "Long Strip",
             "Romance",
@@ -1512,9 +1515,10 @@
         "status": "completed",
         "year": 2019,
         "rating": "safe",
-        "official_en_link": null,
+        "official_en_link": "https://www.tappytoon.com/en/book/a-tender-heart",
         "raw_link": "https://page.kakao.com/home?seriesId=53401930",
-        "cover_art_id": "6c83367e-0976-4fab-a153-a6261cb3933d.jpg"
+        "cover_art_id": "6c83367e-0976-4fab-a153-a6261cb3933d.jpg",
+        "updated_at": "2026-11-11T18:07:50+00:00"
     },
     {
         "id": "fe840243-5b68-447a-ab4b-c094eed7d6af",
@@ -1693,12 +1697,13 @@
         "id": "e4d4eef1-3d4f-4d52-9044-31e46016dc77",
         "title": "The Twins' New Life",
         "alt_titles": [
-            "Ssangdungi Nammaeui New Life",
+            "The Twins' New Life",
             "The Twin Siblings' New Life"
         ],
         "description": "Reborn as the prince and princess of a fantastical land, Arienne Yuriana and her twin brother, Arhen, should have been living a life of luxury… But instead of beautiful palaces, magical adventures, and attentive servants, the twins are left by the emperor to live with their abusive mother in a rundown castle full of cruel maids. However, after a freak accident suddenly leaves them without a guardian, their father reappears, saying that now he wants them to live in the palace! Thrown into an unfamiliar world of royals, can the twins forgive their neglectful dad and make the most of their new life with him? Or will this world prove too dangerous for the two of them to survive?\n\n(The main story ends with Chapter 138, with 21 Epilogue chapters released afterwards.)",
         "tags": [
             "Reincarnation",
+            "Long Strip",
             "Romance",
             "Comedy",
             "Magic",
@@ -1711,9 +1716,10 @@
         "status": "completed",
         "year": 2020,
         "rating": "safe",
-        "official_en_link": null,
+        "official_en_link": "https://www.tappytoon.com/en/book/twins-new-life",
         "raw_link": "https://page.kakao.com/home?seriesId=55025067",
-        "cover_art_id": "dca137f7-e177-4de5-9e60-b87d86fffe94.jpg"
+        "cover_art_id": "dca137f7-e177-4de5-9e60-b87d86fffe94.jpg",
+        "updated_at": "2026-11-10T05:34:34+00:00"
     },
     {
         "id": "16851fef-456a-4efe-ae95-5ac51aa0506a",
@@ -3666,6 +3672,7 @@
             "Magic",
             "Drama",
             "Fantasy",
+            "Web Comic",
             "Full Color"
         ],
         "status": "completed",
@@ -3674,7 +3681,7 @@
         "official_en_link": "https://www.webtoons.com/en/fantasy/the-spark-in-your-eyes/list?title_no=3210",
         "raw_link": "https://comic.naver.com/webtoon/list.nhn?titleId=746833",
         "cover_art_id": "f5c08f61-f39f-4b39-bfd8-39071a8e96e2.jpg",
-        "updated_at": "2026-02-01T09:47:09+00:00"
+        "updated_at": "2026-11-15T05:04:13+00:00"
     },
     {
         "id": "4d97b35d-2d9f-4369-964f-3b0ce2c7fbbc",
@@ -5137,10 +5144,10 @@
     },
     {
         "id": "6e769716-df1e-4d66-89cc-32f3b46e17dc",
-        "title": "My Blasted Reincarnated Life",
+        "title": "Damn Reincarnation",
         "alt_titles": [
             "Bireomeogeul Hwansaeng",
-            "Damn Reincarnation"
+            "My Blasted Reincarnated Life"
         ],
         "description": "When the warrior Hamel sacrifices himself to protect his rival Bermut Lionhart, he makes Bermut vow to vanquish the last of the demon kings.\n\nReincarnated with his memories 300 years later, he is shocked to find that not only are the demon kings still alive, but that he has been reborn as Eugene Lionhart, a member of his former rival’s bloodline!\n\nNow, as Eugene comes of age, he must train to prove himself as a Lionhart and eliminate the remaining demon kings once and for all.\n\n---\n\n- [Webtoon Trailer](https://www.youtube.com/watch?v=7LNsxm0UazQ)",
         "tags": [
@@ -5163,7 +5170,8 @@
         "rating": "safe",
         "official_en_link": "https://tapas.io/series/my-blasted-reincarnated-life/info",
         "raw_link": "https://page.kakao.com/content/59617058",
-        "cover_art_id": "d6613629-9df7-4cc0-89b2-e7b251b7a7e9.jpg"
+        "cover_art_id": "d6613629-9df7-4cc0-89b2-e7b251b7a7e9.jpg",
+        "updated_at": "2026-11-16T05:14:42+00:00"
     },
     {
         "id": "5d05dcb4-1e11-4d2f-b1d1-3506fb7d9420",
@@ -6534,7 +6542,8 @@
         "rating": "erotica",
         "official_en_link": "https://www.webtoons.com/en/romance/tears-on-a-withered-flower/list?title_no=8135",
         "raw_link": "https://comic.naver.com/webtoon/list?titleId=827190",
-        "cover_art_id": "381e3a89-f645-4ac4-af8d-7ad625d4d595.png"
+        "cover_art_id": "381e3a89-f645-4ac4-af8d-7ad625d4d595.png",
+        "updated_at": "2026-11-09T19:30:38+00:00"
     },
     {
         "id": "771ff508-3fd5-4de8-aca1-0b7e64c33c07",
@@ -6927,12 +6936,12 @@
         "id": "f461e344-2385-46b5-83b8-8776f5ea65d0",
         "title": "The Top Dungeon Farmer",
         "alt_titles": [
-            "Only I Farm in the Dungeon",
+            "The Top Dungeon Farmer",
             "Dungeon Farming on My Own",
             "Farming in the Tower Alone",
             "I'm the Only One Farming in the Dungeon",
             "Solo Farming in the Tower",
-            "Nahonja Tabeseo Nongsa"
+            "Only I Farm in the Dungeon"
         ],
         "description": "Sejun, your average Seoul underdog, didn’t expect to grow tomatoes full-time when he stumbled into the mysterious dungeon full of monster quests and extravagant rewards. Yet, there he was, as a farmer growing and selling cash crops while clearing numerous quests that came his way. Will Sejun make it out of the dungeon with the plush rewards he hoped for? At least he has what it takes: optimism, resourcefulness, and a group of loyal furry friends.",
         "tags": [
@@ -6948,6 +6957,7 @@
             "Drama",
             "Fantasy",
             "Monster Girls",
+            "Web Comic",
             "Slice of Life",
             "Cooking",
             "Adaptation",
@@ -6958,7 +6968,8 @@
         "rating": "safe",
         "official_en_link": "https://www.webtoons.com/en/fantasy/the-top-dungeon-farmer/list?title_no=5656",
         "raw_link": "https://comic.naver.com/webtoon/list?titleId=808389",
-        "cover_art_id": "88c8bf13-56be-42df-af48-8be959d3f768.jpg"
+        "cover_art_id": "b6842bb1-3290-436a-a997-5c97a25c3ce0.jpg",
+        "updated_at": "2026-11-13T00:35:34+00:00"
     },
     {
         "id": "2b9f1bbf-7b85-456a-9dcd-f26f7a9880d4",
@@ -7304,7 +7315,7 @@
         "official_en_link": "https://www.webtoons.com/en/fantasy/the-veteran-healer-is-overpowered/list?title_no=7829",
         "raw_link": "https://comic.naver.com/webtoon/list?titleId=836359",
         "cover_art_id": "4b5049ad-73f5-4ab6-bef6-c8674e8303cc.jpg",
-        "updated_at": "2026-04-23T14:28:57+00:00"
+        "updated_at": "2026-11-09T20:33:06+00:00"
     },
     {
         "id": "eb211cad-7fdf-4215-8ea1-5c37a188ce35",
@@ -8036,6 +8047,7 @@
             "Adventure",
             "Magic",
             "Fantasy",
+            "Web Comic",
             "Slice of Life",
             "Cooking",
             "Supernatural",
@@ -8045,10 +8057,10 @@
         "status": "completed",
         "year": 2020,
         "rating": "safe",
-        "official_en_link": null,
-        "raw_link": "https://page.kakao.com/home/정령-농사꾼/55541933",
-        "cover_art_id": "1f0533ae-0c62-4aa9-ab97-3844374e39a5.jpg",
-        "updated_at": "2026-04-23T14:26:42+00:00"
+        "official_en_link": "https://tapas.io/series/farmer-of-spirits/info",
+        "raw_link": "https://page.kakao.com/home/%EC%A0%95%EB%A0%B9-%EB%86%8D%EC%82%AC%EA%BE%BC/55541933",
+        "cover_art_id": "8042a81c-ee51-4ee7-843f-8978195feaae.jpg",
+        "updated_at": "2026-11-15T09:01:28+00:00"
     },
     {
         "id": "79428c31-72f5-4fb0-8579-250f7933b2d5",
@@ -9121,7 +9133,8 @@
         "rating": "safe",
         "official_en_link": "https://www.webtoons.com/en/action/limit-breaker/list?title_no=4176",
         "raw_link": "https://comic.naver.com/webtoon/list?titleId=759940",
-        "cover_art_id": "f2ef53b3-378a-44f2-8451-ddac38dc20ca.jpg"
+        "cover_art_id": "f2ef53b3-378a-44f2-8451-ddac38dc20ca.jpg",
+        "updated_at": "2026-11-13T00:33:22+00:00"
     },
     {
         "id": "67610344-3511-4f5c-b13e-d4a6db395439",
@@ -12352,7 +12365,7 @@
         "id": "ee45e72c-3c25-4fce-8934-08e91458c858",
         "title": "Solitary Lady",
         "alt_titles": [
-            "Jeopgeun Bulga Lady",
+            "Solitary Lady",
             "Untouchable Lady"
         ],
         "description": "“Please, Hilise. Please die in place of Gabrielle.”\n\nMy always dignified brother begged me for the first time. He wants me to die for our stepsister, whom we don’t even share a drop of blood with.\n\n“For the first and last time, I ask you this.”\n\nI’ve always been miserable, and there is no exception this time. The seventh time that I was betrayed and killed, I was completely free of lingering feelings.\n\n“I’m glad that you’re a scumbag until the end.”\n\nI won’t be swayed by love anymore. It’s my turn to abandon them first.\n\n---\nNoblewoman Hillis Inoaden has had many lives so far (seven, to be exact) but she has always been regarded the same in all of them: meek, submissive, and a pest. But in her eighth resurrection, she no longer bends to the nobles that encircle her, nor does she continue to live in the shadows of her wicked brother and stepsister. With a sacred power passed down from her lineage and the title of Family Head, she sets out for revenge and to change the grave destiny that awaits her.\n\n---\nSeason 1 artist: Mingsung\nSeason 2 artist: ZI.O\n\n**Original Webtoon:** [Daum](https://webtoon.kakao.com/content/%EC%A0%91%EA%B7%BC-%EB%B6%88%EA%B0%80-%EB%A0%88%EC%9D%B4%EB%94%94/2497), [KakaoPage](https://page.kakao.com/content/56976992)\n\n**Official Translations:**\n* English: [Radish](https://radishfiction.com/stories/17114), [Tapas](https://tapas.io/series/solitary-lady/info)\n* [Chinese (Simplified) / 汉语](https://www.podoteng.com/)\n* [Chinese (Traditional) / 漢語](https://tw.kakaowebtoon.com/content/%E7%84%A1%E6%B3%95%E8%A6%AA%E8%BF%91%E7%9A%84%E5%8D%83%E9%87%91/148)\n* [French / Français](https://fr.piccoma.com/fr/product/33)\n* [Indonesian / Bahasa Indonesia](https://id.kakaowebtoon.com/content/Solitary-Lady/83)\n* [Japanese / 日本語](https://piccoma.com/web/product/72845)\n* [Thai / ภาษาไทย](https://th.kakaowebtoon.com/content/%E0%B9%80%E0%B8%A5%E0%B8%94%E0%B8%B5%E0%B9%89%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%AB%E0%B9%89%E0%B8%B2%E0%B8%A1%E0%B9%81%E0%B8%95%E0%B8%B0%E0%B8%95%E0%B9%89%E0%B8%AD%E0%B8%87/202)\n\n[Official English Novel Translation](https://radishfiction.com/stories/18632)",
@@ -12370,9 +12383,10 @@
         "status": "completed",
         "year": 2021,
         "rating": "safe",
-        "official_en_link": null,
+        "official_en_link": "https://tapas.io/series/solitary-lady/info",
         "raw_link": "https://page.kakao.com/home?seriesId=56976992",
-        "cover_art_id": "cc6c9dc2-eb30-4b21-aeae-077dc07d3236.jpg"
+        "cover_art_id": "cc6c9dc2-eb30-4b21-aeae-077dc07d3236.jpg",
+        "updated_at": "2026-11-12T23:59:28+00:00"
     },
     {
         "id": "41fbd08c-e2da-4f62-ae84-5ce55503e116",
@@ -13305,7 +13319,7 @@
             "Quick Teleporting Genius from Magic School",
             "Magic Academy's Genius Blinker"
         ],
-        "description": "In the game Aether World, **Baek Yuseol** is considered the most useless character because he can't use magic like everyone else. His only skill, Blink, is a short-range teleportation ability most players consider worthless. But when he’s tasked with reaching the game's true ending, Baek Yuseol decides to use his unconventional skill to achieve this impossible goal. \n\nCan this so-called \"**TRASH**\" character outsmart his powerful peers, form unlikely alliances, and ultimately master the game?",
+        "description": "In the game *Aether World*, Baek Yuseol is considered the most useless character because he can't use magic like everyone else. His only skill, Blink, is a short-range teleportation ability most players consider worthless. \n\nBut when he’s tasked with reaching the game's true ending, Baek Yuseol decides to use his unconventional skill to achieve this impossible goal. \n\nCan this so-called \"trash\" character outsmart his powerful peers, form unlikely alliances, and ultimately master the game?",
         "tags": [
             "Reincarnation",
             "Monsters",
@@ -13331,7 +13345,7 @@
         "official_en_link": "https://tapas.io/series/blink-master-of-the-magic-academy/info",
         "raw_link": "https://page.kakao.com/content/64227839",
         "cover_art_id": "c7816ace-1eef-4f26-a931-060355887224.jpg",
-        "updated_at": "2026-08-16T03:57:47+00:00"
+        "updated_at": "2026-11-12T16:58:01+00:00"
     },
     {
         "id": "d1d16bd6-6b08-4985-b15e-e8586a8de78a",
@@ -13581,7 +13595,7 @@
         "id": "ae0b1d1e-88b1-4045-9ace-d7f4045f4081",
         "title": "The Thorn That Pierces Me",
         "alt_titles": [
-            "Nareul Jjireuneun Gasi",
+            "The Thorn That Pierces Me",
             "The Thorn in My Flesh",
             "Thorns That Pierce Me",
             "Stinging-Me Thorn"
@@ -13605,7 +13619,7 @@
         "official_en_link": "https://www.tappytoon.com/en/book/thorn-that-pierces-me",
         "raw_link": "https://page.kakao.com/content/56615214",
         "cover_art_id": "eeecbb2d-eb81-4935-af40-7ebecd3f5ec1.jpg",
-        "updated_at": "2026-04-26T00:24:28+00:00"
+        "updated_at": "2026-11-11T02:47:10+00:00"
     },
     {
         "id": "cb7109d0-3f4e-48f8-89c8-9827aef61b6c",
@@ -13934,8 +13948,8 @@
         "id": "2911ee11-aedf-49fa-a58b-9885343f3fb6",
         "title": "Spirit Sword Sovereign",
         "alt_titles": [
-            "Líng Jiàn Zūn",
             "Ling Jian Zun",
+            "Spirit Sword Sovereign",
             "Spirit Sword Master"
         ],
         "description": "Once the spirit sword roars, within heaven, earth and the three worlds, I shall reign as the sovereign! Those who do not submit shall die!",
@@ -13953,9 +13967,10 @@
         "status": "completed",
         "year": 2018,
         "rating": "safe",
-        "official_en_link": null,
+        "official_en_link": "https://comics.inkr.com/title/707-spirit-sword-sovereign-season-1",
         "raw_link": "http://ac.qq.com/Comic/comicInfo/id/622561",
-        "cover_art_id": "7e478617-a6b8-403e-a411-a188ed37f79a.jpg"
+        "cover_art_id": "7e478617-a6b8-403e-a411-a188ed37f79a.jpg",
+        "updated_at": "2026-11-15T09:22:13+00:00"
     },
     {
         "id": "e3d84c49-1680-42b5-a7c9-5dfde5260cc8",
@@ -15376,7 +15391,7 @@
         "official_en_link": "https://webtoons.com/en/thriller/sweethome/list?title_no=1285",
         "raw_link": "https://comic.naver.com/webtoon/list?titleId=701081",
         "cover_art_id": "c7130fcd-f384-4ae1-9d11-70a2c8e74f24.jpg",
-        "updated_at": "2026-02-01T12:09:01+00:00"
+        "updated_at": "2026-11-13T22:25:42+00:00"
     },
     {
         "id": "2a3174c7-c448-440c-8eb1-473765d92f52",
@@ -15461,14 +15476,15 @@
     },
     {
         "id": "6439c33f-1f77-4aef-ac54-b3632bb17d0f",
-        "title": "Spirit Blade Mountain",
+        "title": "Once upon a time there was a Lingjian Mountain",
         "alt_titles": [
-            "Cong Qian You Zuo Ling Jian Shan",
             "Congqian Youzuo Lingjianshan",
-            "Ling Jian Shan",
-            "Mt. Reiken",
+            "Once upon a time there was a Lingjian Mountain",
+            "Spirit Blade Mountain",
             "Once Upon a Time in Lingjian Mountain",
-            "There Was a Spiritual Sword Mountain"
+            "There Was a Spiritual Sword Mountain",
+            "Ling Jian Shan",
+            "Mt. Reiken"
         ],
         "description": "A comet falling will bring about a great calamity, and in order to choose a child fated by the falling comet, the family of the \"Reiken\" clan with a long storied history is once again resuming its entrance examination process to find disciples. The protagonist Ōriku (Lu Wang in the original novel), who possesses a special soul that only appears once in a thousand years, decides to take the exam, and he starts down the path toward becoming an exceptional sage.  \r\n  \r\nThe links are to AnimeNewsNetwork for the anime:  \r\n[Season 1](https://www.animenewsnetwork.com/encyclopedia/anime.php?id=17829)  \r\n[Season 2](https://www.animenewsnetwork.com/encyclopedia/anime.php?id=18800)",
         "tags": [
@@ -15480,12 +15496,13 @@
             "Supernatural",
             "Full Color"
         ],
-        "status": "ongoing",
+        "status": "cancelled",
         "year": null,
         "rating": "safe",
-        "official_en_link": null,
+        "official_en_link": "https://honeytoon.com/comic/lingjian-mountain",
         "raw_link": "https://ac.qq.com/Comic/comicInfo/id/524356",
-        "cover_art_id": "e9996db8-71c5-46da-8f9d-421b3379be28.png"
+        "cover_art_id": "e9996db8-71c5-46da-8f9d-421b3379be28.png",
+        "updated_at": "2026-11-15T09:06:12+00:00"
     },
     {
         "id": "273e000d-884b-451c-835d-3f57951d397a",
@@ -16648,27 +16665,29 @@
     },
     {
         "id": "132eff91-b4f1-42d1-982c-cb1aec6f0a8a",
-        "title": "So I Married an Anti-Fan",
+        "title": "So I Married the Anti-Fan",
         "alt_titles": [
-            "Geuraeseo Naneun Antipaengwa Gyeolhonhaetda",
             "So I Married the Anti-Fan",
+            "So I Married an Anti-Fan",
             "So I Married My Anti-Fan"
         ],
-        "description": "A romance between famous K-pop star WhoJoon and his official anti-fan reporter Lee Geun-Young who end up cohabitating…!\n\n---\nHow far would you go to take down the person you hate most? With no house, no job, and nothing left to lose, Geunyeong Lee is willing to risk it all to bring down the country’s national treasure, Korean superstar Who Joon. But once the two really get to know each other, bringing him down suddenly becomes a lot harder. Will she be able to ruin him once and for all after she learns the truth about the man behind the popstar?\n\n---\n**Original Webtoon:** [Naver Series](https://series.naver.com/comic/detail.series?productNo=3817642), [Naver Webtoon](https://comic.naver.com/webtoon/list.nhn?titleId=721457)\n\n**Official Translations:**\n* [English](https://www.webtoons.com/en/romance/so-i-married-the-antifan/list?title_no=2739)\n* [Chinese (Simplified) / 汉语](https://www.dongmanmanhua.cn/LOVE/suoyiheheifenjiehunle/list?title_no=1374)\n* [Chinese (Traditional) / 漢語](https://www.webtoons.com/zh-hant/romance/withantifan/list?title_no=1604)\n* [French / Français](https://www.webtoons.com/fr/romance/anti-fan/list?title_no=2308)\n* [German / Deutsch](https://www.webtoons.com/de/romance/so-i-married-the-antifan/list?title_no=3094)\n* [Indonesian / Bahasa Indonesia](https://www.webtoons.com/id/romance/anti-fan/list?title_no=1597)\n* [Japanese / 日本語](https://manga.line.me/product/periodic?id=Z0000463)\n* [Spanish / Español](https://www.webtoons.com/es/romance/so-i-married-the-antifan/list?title_no=2870)\n* [Thai / ภาษาไทย](https://www.webtoons.com/th/romance/anti-fan/list?title_no=1600)",
+        "description": "How far would you go to take down the person you hate most? With no house, no job, and nothing left to lose, Geunyeong Lee is willing to risk it all to bring down the country’s national treasure, Korean superstar Who Joon. But once the two really get to know each other, bringing him down suddenly becomes a lot harder. Will she be able to ruin him once and for all after she learns the truth about the man behind the popstar?\n\n---\n**Original Webtoon:** [Naver Series](https://series.naver.com/comic/detail.series?productNo=3817642), [Naver Webtoon](https://comic.naver.com/webtoon/list.nhn?titleId=721457)\n\n**Official Translations:**\n* [English](https://www.webtoons.com/en/romance/so-i-married-the-antifan/list?title_no=2739)\n* [Chinese (Simplified) / 汉语](https://www.dongmanmanhua.cn/LOVE/suoyiheheifenjiehunle/list?title_no=1374)\n* [Chinese (Traditional) / 漢語](https://www.webtoons.com/zh-hant/romance/withantifan/list?title_no=1604)\n* [French / Français](https://www.webtoons.com/fr/romance/anti-fan/list?title_no=2308)\n* [German / Deutsch](https://www.webtoons.com/de/romance/so-i-married-the-antifan/list?title_no=3094)\n* [Indonesian / Bahasa Indonesia](https://www.webtoons.com/id/romance/anti-fan/list?title_no=1597)\n* [Japanese / 日本語](https://manga.line.me/product/periodic?id=Z0000463)\n* [Spanish / Español](https://www.webtoons.com/es/romance/so-i-married-the-antifan/list?title_no=2870)\n* [Thai / ภาษาไทย](https://www.webtoons.com/th/romance/anti-fan/list?title_no=1600)",
         "tags": [
             "Long Strip",
             "Romance",
             "Comedy",
             "Drama",
             "Web Comic",
+            "Adaptation",
             "Full Color"
         ],
         "status": "completed",
         "year": 2018,
         "rating": "safe",
-        "official_en_link": null,
+        "official_en_link": "https://www.webtoons.com/en/romance/so-i-married-the-antifan/list?title_no=2739",
         "raw_link": "https://comic.naver.com/webtoon/list.nhn?titleId=721457",
-        "cover_art_id": "885de73c-38c0-465e-a083-d88fd641d0e7.jpg"
+        "cover_art_id": "885de73c-38c0-465e-a083-d88fd641d0e7.jpg",
+        "updated_at": "2026-11-12T06:53:08+00:00"
     },
     {
         "id": "7b214a16-ef4e-4cde-92b0-557bdc41f36b",
@@ -25125,7 +25144,9 @@
     {
         "id": "6cd319d4-0f33-48a2-9a65-a68db9fea5ee",
         "title": "The Support Ate it All",
-        "alt_titles": [],
+        "alt_titles": [
+            "The Support Ate it All"
+        ],
         "description": "The protagonist, who was enjoying the RPG game Dragon Slayer Academy, succeeds in raising 1,000 S-class heroes as the strongest supporter in the game.\n\nOne day, a mysterious quest window appears in front of him, and he is presented with a hidden quest that allows him to raise EX-class heroes that surpass S-class heroes.\n\nUpon accepting the quest, he finds himself transported into the game world of Dragon Slayer Academy...",
         "tags": [
             "Action",
@@ -25135,16 +25156,16 @@
             "Isekai",
             "Drama",
             "Fantasy",
-            "Web Comic",
             "Adaptation",
             "Full Color"
         ],
         "status": "ongoing",
         "year": 2025,
         "rating": "safe",
-        "official_en_link": null,
+        "official_en_link": "https://www.webtoons.com/en/-/-/list?title_no=8954",
         "raw_link": "https://comic.naver.com/webtoon/list?titleId=840702",
-        "cover_art_id": "5df2b1d0-cac4-4142-8f2d-208bbb117024.jpg"
+        "cover_art_id": "5df2b1d0-cac4-4142-8f2d-208bbb117024.jpg",
+        "updated_at": "2026-11-14T21:45:15+00:00"
     },
     {
         "id": "5057d42d-ee21-468b-97e6-ba66922b0449",
@@ -25349,13 +25370,13 @@
     },
     {
         "id": "07e35e86-0dd9-4752-97f2-0c72e9b0ee5c",
-        "title": "Silver Gravekeeper",
+        "title": "The Last Gravekeeper",
         "alt_titles": [
             "The Last Gravekeeper",
-            "The Last Guardian",
+            "Silver Gravekeeper",
             "The Silver Guardian",
-            "Yín Zhī Shǒu Mù Rén",
-            "Yin Zhi Shoumuren"
+            "Yin Zhi Shoumuren",
+            "The Last Guardian"
         ],
         "description": "The MC is a really poor student that loves playing games. One of his friends is a popular student detective that convinces him into helping with a murder case. After viewing the last moments of an old man being held at gun point, the scene forces the MC into a virtual reality game, dropping him off at a desert landscape with some pyramids. The MC goes with the flow, and the first thing he sees is a BOSS sand monster and a quest option. Like any MC, he expects to defeat the Boss to win, right? No, it turns out he's the last Gravekeeper and he's supposed to protect the treasure against the Tomb Raiders. That old man? He was his grandfather, and they meet in virtual reality.",
         "tags": [
@@ -25373,7 +25394,8 @@
         "rating": "suggestive",
         "official_en_link": "https://www.webnovel.com/comic/the-last-tomb-keeper_16585015405470301",
         "raw_link": null,
-        "cover_art_id": "7bc89344-7756-4fc9-b988-1e59d3af7f20.jpg"
+        "cover_art_id": "7bc89344-7756-4fc9-b988-1e59d3af7f20.jpg",
+        "updated_at": "2026-11-11T07:12:36+00:00"
     },
     {
         "id": "d070407f-1739-4b2b-95c2-dabf63c517d5",
@@ -38695,7 +38717,7 @@
         "official_en_link": "https://www.webtoons.com/en/fantasy/im-the-queen-in-this-life/list?title_no=4886",
         "raw_link": "https://comic.naver.com/webtoon/list?titleId=798917",
         "cover_art_id": "6afdbf96-5d06-4032-aec8-f8b426c70bc2.jpg",
-        "updated_at": "2026-04-06T17:24:26+00:00"
+        "updated_at": "2026-11-11T18:25:47+00:00"
     },
     {
         "id": "5882a49e-85d3-4af8-b66a-f155e6a2416f",
@@ -41094,13 +41116,14 @@
     },
     {
         "id": "677b6ebf-181f-4241-9f20-3211c9e058a4",
-        "title": "Spring's Espresso",
+        "title": "Bom's Espresso",
         "alt_titles": [
             "Bom's Espresso",
+            "Spring Espresso",
             "Espresso of Spring",
-            "Spring Espresso"
+            "Spring's Espresso"
         ],
-        "description": "Bom Sol, owner of 'Cafe Spring,' is now on a job search after closing it down. Though good looking and skilled, she came to work under the world renowned (but also prickly) barista Jake K. For some reason, he looks familiar? This is Bom Sol's first experience working in a company. Can she get through this smoothly?  \n  \n\"Isn't it time you remembered? Cafe Spring, frequent customer, high schooler.\"",
+        "description": "Coffee-loving Yoon Bomsol has been struggling ever since her beloved business, Cafe Bom, went under. When she lands a job as assistant to Jake K., an arrogant but sought-after barista, she has no idea that he is really Kim Jaehee, a customer of hers who proposed to her almost a decade ago. Reunited once again in the world of coffee, will Bomsol see Jaehee for the man he’s trying to be? Or will this second encounter be a “latte” to handle?",
         "tags": [
             "Long Strip",
             "Romance",
@@ -41112,9 +41135,10 @@
         "status": "completed",
         "year": 2021,
         "rating": "safe",
-        "official_en_link": null,
+        "official_en_link": "https://tapas.io/series/boms-espresso/info",
         "raw_link": "https://page.kakao.com/home/56326262",
-        "cover_art_id": "899eb578-8695-4dae-a144-b4ba61094b17.png"
+        "cover_art_id": "7ab9ecdc-6c8a-45bc-974e-41e346d878ad.png",
+        "updated_at": "2026-11-15T19:52:11+00:00"
     },
     {
         "id": "f51628bb-e1a0-4ebc-a55a-4c85d475a49f",
@@ -41910,12 +41934,13 @@
             "Slice of Life",
             "Full Color"
         ],
-        "status": "ongoing",
+        "status": "completed",
         "year": null,
         "rating": "safe",
         "official_en_link": null,
         "raw_link": null,
-        "cover_art_id": "0b0c3002-0766-4f90-acd2-7345c2ec8220.jpg"
+        "cover_art_id": "0b0c3002-0766-4f90-acd2-7345c2ec8220.jpg",
+        "updated_at": "2026-11-14T01:25:57+00:00"
     },
     {
         "id": "353c2575-de53-4496-9cab-397c6f8502fe",
@@ -42698,9 +42723,10 @@
     },
     {
         "id": "0a6d21d6-73ca-4d68-843d-711e6c7e6418",
-        "title": "Silver Demon King",
+        "title": "Silver Devil King",
         "alt_titles": [
-            "Silver Devil King"
+            "Silver Devil King",
+            "Silver Demon King"
         ],
         "description": "Yooan Ha, a high school senior, messed up his SATs because he mismarked his papers. He is approached by a foreigner- no, a demon who proposes to turn back time. In exchange, Yooan must stand in as the demon king's replacement...\n\nWill Yooan, living the demon king's life, be able to safely return to his own life?\n\n“Should I live however I want? I'm the real king until the real one returns!”\n\n---\n**Original Webtoon:** [Daum](https://webtoon.kakao.com/content/%EC%9D%80%EB%B9%9B%EB%A7%88%EA%B3%84%EC%99%95/2418), [KakaoPage](https://page.kakao.com/home?seriesId=55624572)\n\n**Official Translations:**\n* English: [COPIN](https://copincomics.com/toon/134), [Tappytoon](https://www.tappytoon.com/en/comics/silver-devil-king), [Pocket Comics](https://www.pocketcomics.com/comic/7756)\n*Note: For the official English, Tappytoon, and Pocket Comics use the Copin Translation.*\n* [French / Français](https://www.delitoon.com/webtoon/le-roi-demon-aux-cheveux-dargent)\n* [Japanese / 日本語](https://piccoma.com/web/product/58402)",
         "tags": [
@@ -42720,12 +42746,13 @@
             "Adaptation",
             "Full Color"
         ],
-        "status": "ongoing",
+        "status": "completed",
         "year": 2020,
         "rating": "safe",
-        "official_en_link": null,
+        "official_en_link": "https://www.tappytoon.com/en/book/silver-devil-king",
         "raw_link": "https://page.kakao.com/home/%EC%9D%80%EB%B9%9B%EB%A7%88%EA%B3%84%EC%99%95/55624572",
-        "cover_art_id": "c67bd2cb-bf09-4dbb-b2f1-ed8b97a73dc2.jpg"
+        "cover_art_id": "c67bd2cb-bf09-4dbb-b2f1-ed8b97a73dc2.jpg",
+        "updated_at": "2026-11-11T06:07:51+00:00"
     },
     {
         "id": "c1c7af74-917d-49aa-aa83-90cdcbb4c9d7",
@@ -43515,7 +43542,8 @@
         "rating": "suggestive",
         "official_en_link": "https://www.webnovel.com/comic/12265357306180601",
         "raw_link": "https://ac.qq.com/Comic/comicInfo/id/632458",
-        "cover_art_id": "555b673e-2ba3-4412-bf5d-f8ff7d40aae5.png"
+        "cover_art_id": "555b673e-2ba3-4412-bf5d-f8ff7d40aae5.png",
+        "updated_at": "2026-11-09T19:31:04+00:00"
     },
     {
         "id": "da3f22d5-a9c0-47ae-b39c-9db0aca11dd0",
@@ -45978,8 +46006,7 @@
         "id": "d9fa7a13-fc92-4938-986a-a2706aa3c01c",
         "title": "Another Typical Fantasy Romance",
         "alt_titles": [
-            "Amuteun Rofan Majseupnida",
-            "Amuteun Ropan Matseumnida"
+            "Another Typical Fantasy Romance"
         ],
         "description": "After the gods dropped her in the world of her favorite fantasy romance novel, Lithera was quick to realize that happily-ever-afters were never easy to get. Given another shot at happiness, she is now determined to avoid the mistakes of her previous life, starting by meeting the sweet and caring Grand Duke she spent years exchanging letters with… Another typical female lead, with another typical Duke, promised to wed. Will this story go the typical path we all expect?",
         "tags": [
@@ -45992,13 +46019,13 @@
             "Fantasy",
             "Full Color"
         ],
-        "status": "ongoing",
+        "status": "completed",
         "year": 2021,
         "rating": "safe",
         "official_en_link": "https://www.tappytoon.com/en/book/another-typical-fantasy-romance",
         "raw_link": "https://www.pocketcomics.com/comic/3611/",
         "cover_art_id": "dfca0644-6dea-4db1-9e06-590562179865.jpg",
-        "updated_at": "2026-11-07T22:52:33+00:00"
+        "updated_at": "2026-11-11T22:47:23+00:00"
     },
     {
         "id": "24d78de2-df93-46c8-9dc5-91f997d2136d",
@@ -46884,7 +46911,7 @@
         "official_en_link": null,
         "raw_link": "https://ac.qq.com/Comic/comicInfo/id/650527",
         "cover_art_id": "9d086823-b95c-4ba3-a6ee-98e494835c4e.jpg",
-        "updated_at": "2026-08-07T14:33:26+00:00"
+        "updated_at": "2026-11-09T19:30:50+00:00"
     },
     {
         "id": "49223ab1-f820-47dd-bbac-8727d78d2b37",
@@ -53436,7 +53463,8 @@
         "rating": "safe",
         "official_en_link": "https://tapas.io/series/doctor-player/info",
         "raw_link": "https://page.kakao.com/content/60708678",
-        "cover_art_id": "b875d245-32e8-4b8c-acb5-d391698ed2b3.jpg"
+        "cover_art_id": "b875d245-32e8-4b8c-acb5-d391698ed2b3.jpg",
+        "updated_at": "2026-11-11T21:52:12+00:00"
     },
     {
         "id": "8558b5d2-3292-48ce-b2d7-d7b26e520dfd",
@@ -57929,6 +57957,7 @@
         "id": "91176b38-fe94-42c1-9fe4-d18ae733af0c",
         "title": "I Came Back as a Martial Genius",
         "alt_titles": [
+            "I Came Back as a Martial Genius",
             "Return of the Martial Arts Genius"
         ],
         "description": "Demons came pouring from a portal that appeared out of nowhere and caused the Cataclysm. But all hope is not lost thanks to the Awakeners, people who can fight these demons. \n\nLee Jun, a D-rank Awakener, is one of them. He fought demons heroically, but as someone who inherited nothing from his family, he could only go so far. \n\nAs Jun Lee’s life slowly whittled away, a system message appeared, informing him that a special martial arts route had opened...",
@@ -57942,15 +57971,15 @@
             "Wuxia",
             "Drama",
             "Fantasy",
-            "Web Comic",
             "Full Color"
         ],
-        "status": "ongoing",
+        "status": "completed",
         "year": 2023,
         "rating": "safe",
         "official_en_link": "https://tapas.io/series/i-came-back-as-a-martial-genius/info",
         "raw_link": "https://page.kakao.com/content/62263317",
-        "cover_art_id": "6ae81c45-7cd6-4413-af96-545a4ef04cd1.jpg"
+        "cover_art_id": "6ae81c45-7cd6-4413-af96-545a4ef04cd1.jpg",
+        "updated_at": "2026-11-11T22:34:06+00:00"
     },
     {
         "id": "404bec1a-bb4c-433b-822f-810066a2a5e3",
@@ -60938,6 +60967,7 @@
         "id": "d48e6c94-98eb-4c42-b2d5-fba678ae09aa",
         "title": "Spirit Hunter",
         "alt_titles": [
+            "Spirit Hunter",
             "Moshin Hunter"
         ],
         "description": "Spirits roam the land in the mountainous country of Donghye. Some live peacefully alongside human beings, whereas others prey on the innocent. Solitary swordsman Sehui Han travels the land hunting down spirits and ghosts that plague the lives of ordinary folk. He is aided by a powerful spirit called Black Tiger, who grants Sehui strength in return for being allowed to feed on the spirits they meet. One day, Sehui encounters a young spirit called the Hwimori. Though she appears to be an innocent child, government soldiers are on her trail, determined to track her down. Empathizing with her plight, Sehui embarks upon a journey to restore her name and memories… but what will they find at the end of their road?\r\n\r\n---\r\n- [Official English <Tappytoon> Translation](https://www.tappytoon.com/en/comics/spirit-hunter)\r\n\r\n- [Official Japanese Translation](https://manga.line.me/product/periodic?id=Z0001679)\r\n\r\n- [Official Indonesian Translation](https://www.webtoons.com/id/action/spirit-hunter/list?title_no=2259)",
@@ -60956,9 +60986,10 @@
         "status": "completed",
         "year": 2020,
         "rating": "safe",
-        "official_en_link": null,
+        "official_en_link": "https://www.webtoons.com/en/supernatural/spirit-hunter/list?title_no=3185",
         "raw_link": "https://comic.naver.com/webtoon/list.nhn?titleId=751208",
-        "cover_art_id": "c79a05d8-6698-4219-83ae-3c2bc439344a.jpg"
+        "cover_art_id": "8af9f057-9cba-482b-b491-5745d90fed0a.jpg",
+        "updated_at": "2026-11-15T09:14:26+00:00"
     },
     {
         "id": "c61324a7-066d-490d-8979-545d3c3f3099",
@@ -61867,12 +61898,13 @@
             "Slice of Life",
             "Full Color"
         ],
-        "status": "ongoing",
+        "status": "completed",
         "year": 2019,
         "rating": "safe",
         "official_en_link": null,
         "raw_link": "https://manga.bilibili.com/detail/mc26551?from=manga_search",
-        "cover_art_id": "3940ba21-144a-42da-a579-7d38097d719c.jpg"
+        "cover_art_id": "3940ba21-144a-42da-a579-7d38097d719c.jpg",
+        "updated_at": "2026-11-10T03:33:32+00:00"
     },
     {
         "id": "5b0d31e1-2ae7-4510-b714-8bcc3a566256",
@@ -62517,10 +62549,11 @@
         "id": "84a8badf-8800-4ede-bf18-18aaafc40d12",
         "title": "Special Martial Arts Extreme Hell Private High School",
         "alt_titles": [
-            "Geukji High",
+            "Special Martial Arts Extreme Hell Private High School",
             "Geukji High (HUH IL)",
             "Geukji High School",
-            "Gyeogtugi Teugseonghwa Salibgogyo Geugji Go"
+            "Gyeogtugi Teugseonghwa Salibgogyo Geugji Go",
+            "Geukji High"
         ],
         "description": "A teenager decides to enroll in a Martial Arts High school so he can learn how to defend himself and not get bullied anymore. But the school he has chosen to enroll in is not like all other typical martial arts schools and he will soon be caught up by a surprise!\n\n[Wikipedia](https://ko.wikipedia.org/wiki/%EA%B2%A9%ED%88%AC%EA%B8%B0%ED%8A%B9%EC%84%B1%ED%99%94%EC%82%AC%EB%A6%BD%EA%B3%A0%EA%B5%90_%EA%B7%B9%EC%A7%80%EA%B3%A0)",
         "tags": [
@@ -62536,7 +62569,8 @@
         "rating": "safe",
         "official_en_link": null,
         "raw_link": "https://comic.naver.com/webtoon/list?titleId=395442",
-        "cover_art_id": "a3abd87f-ef38-4e85-a0d0-d57c8473390e.jpg"
+        "cover_art_id": "a3abd87f-ef38-4e85-a0d0-d57c8473390e.jpg",
+        "updated_at": "2026-11-15T05:09:40+00:00"
     },
     {
         "id": "b3e43453-5b24-4bb3-97f7-73060a8fd0e8",
@@ -65918,8 +65952,9 @@
     },
     {
         "id": "89059c67-08e2-443a-8d5a-eeda3fab46bb",
-        "title": "Somehow, I Raised a Prince",
+        "title": "Somehow, I Ended Up Raising a Prince",
         "alt_titles": [
+            "Somehow, I Ended Up Raising a Prince",
             "Raising a Dragon Prince"
         ],
         "description": "When the egg was rolled in her arms, the dragon was born.\r\n\r\nA full-fledged baby-sitter.\r\n\r\nOne well-bred dragon prince of one of the ten emperors.\r\n\r\nAdele is a girl who grew up in an orphanage and came to her uncle’s house.\r\n\r\nWhile being in charge of her aunt’s farm for nine years and taking care of all the insane things on a cow ranch, she accidentally finds a large egg in a tree hole. A child who wakes up from the egg follows Adele like a parent, and Adele gives the child a name, Sigmund.\r\n\r\nIn fact, Sigmund, who must be the Emperor of the Empire, stays with Adele in the form of a child, sealed with his powerful mana sealed.\r\n\r\nGrand Duke Ernest and Archmage Jensen try to find the egg of the lost dragon.\r\n\r\nLushen, head of the Imperial knighthood, assisted by Zion, daughter of Grand Duke Ernest, who has grown up as a man since childhood helps Adele.\r\n\r\nAdele and Sigmund finally enter the imperial palace where they were awaited.\r\n\r\nA magical healing love story unfolded by two people.",
@@ -65938,7 +65973,8 @@
         "rating": "safe",
         "official_en_link": null,
         "raw_link": "https://www.comico.kr/comic/7659",
-        "cover_art_id": "679ac9e6-9592-4e91-8f3a-400ef6f743f5.jpg"
+        "cover_art_id": "679ac9e6-9592-4e91-8f3a-400ef6f743f5.jpg",
+        "updated_at": "2026-11-13T05:25:13+00:00"
     },
     {
         "id": "5045f2dc-0c63-4160-af0f-c8b8c9bdeadc",
@@ -67538,10 +67574,11 @@
         "id": "8b90ec32-d7f8-4786-9167-5d43a8d26503",
         "title": "My Evil Husband is Obsessed With the Wrong Person",
         "alt_titles": [
+            "My Evil Husband is Obsessed With the Wrong Person",
             "Dear Villainous Husband, the One to Be Obsessed With Is Over There",
             "The Person Who Is Obsessed With the Villain Husband Is Over There",
-            "Villainous Husband, the One You're Obsessed With Is Over There",
-            "Mr. Villain Husband, the One You Should Be Obsessing With Is Over There"
+            "Mr. Villain Husband, the One You Should Be Obsessing With Is Over There",
+            "Villainous Husband, the One You're Obsessed With Is Over There"
         ],
         "description": "Getting reincarnated into the world of a novel is never easy, but possessing a doomed bride on her way down the aisle to marry a murderous emperor is just unfair! Now, the newly reincarnated Angelica has no choice but to learn to survive the whims of her new husband, Emperor Ranielo… Well, at least until he falls for his fated love interest and she can slip away unnoticed. But as the days pass, Ranielo’s interest in her only grows. Can this tyrant be tamed, or will Angelica find that some destinies can’t be unwritten?",
         "tags": [
@@ -67551,15 +67588,17 @@
             "Fantasy",
             "Web Comic",
             "Mystery",
+            "Adaptation",
             "Full Color",
             "Tragedy"
         ],
-        "status": "ongoing",
+        "status": "completed",
         "year": 2023,
         "rating": "safe",
         "official_en_link": "https://www.tappytoon.com/en/book/my-evil-husband-is-obsessed-with-the-wrong-person",
         "raw_link": "https://page.kakao.com/content/63158013",
-        "cover_art_id": "d9f1151c-de70-4c5b-ad96-5ad74ec8f0c2.jpg"
+        "cover_art_id": "d9f1151c-de70-4c5b-ad96-5ad74ec8f0c2.jpg",
+        "updated_at": "2026-11-11T05:48:16+00:00"
     },
     {
         "id": "80335a09-a789-4eb5-9397-77c29b3582f6",
@@ -69492,7 +69531,7 @@
         "official_en_link": "https://www.webtoons.com/en/romance/i-swear-i-really-like-you/list?title_no=5269",
         "raw_link": "https://comic.naver.com/webtoon/list?titleId=755788",
         "cover_art_id": "721288db-6b49-4566-b11f-9ab3551865d6.jpg",
-        "updated_at": "2026-04-13T09:28:27+00:00"
+        "updated_at": "2026-11-09T19:31:12+00:00"
     },
     {
         "id": "dbc0e46b-e98c-4f58-b932-96e2cf364c11",
@@ -77408,8 +77447,7 @@
         "id": "627fbb20-f1f7-4f0e-ae9c-4217ad0d7ff2",
         "title": "Stop Summoning Me!",
         "alt_titles": [
-            "Bié Zài Zhàohuàn Wǒ La!",
-            "Bie Zai Zhaohuan Wo La!",
+            "Stop Summoning Me!",
             "Please Stop Summoning Me!",
             "Don't Call Me Anymore!",
             "Don't Beckon Me Once More!"
@@ -77423,15 +77461,15 @@
             "Martial Arts",
             "Harem",
             "Fantasy",
-            "Web Comic",
             "Full Color"
         ],
-        "status": "ongoing",
+        "status": "cancelled",
         "year": 2021,
         "rating": "suggestive",
         "official_en_link": null,
-        "raw_link": "https://manga.bilibili.com/m/detail/mc30646",
-        "cover_art_id": "e619aef5-d884-4a65-a9be-0d51e88d4173.jpg"
+        "raw_link": "https://manga.bilibili.com/detail/mc30646",
+        "cover_art_id": "e619aef5-d884-4a65-a9be-0d51e88d4173.jpg",
+        "updated_at": "2026-11-10T18:44:49+00:00"
     },
     {
         "id": "050cac22-5706-43c2-9827-d4c699082953",
@@ -82378,7 +82416,7 @@
         "id": "be6e00ba-27da-4d7c-8489-8518935e9ad4",
         "title": "What's Wrong with Secretary Kim?",
         "alt_titles": [
-            "Kim Biseoga Wae Geureolgga",
+            "What's Wrong with Secretary Kim?",
             "Why Secretary Kim?",
             "Why Would Secretary Kim Do That?"
         ],
@@ -82397,7 +82435,8 @@
         "rating": "safe",
         "official_en_link": "https://tapas.io/series/whats-wrong-with-secretary-kim/info",
         "raw_link": "https://page.kakao.com/home?seriesId=48704250",
-        "cover_art_id": "a15abf57-b4f5-4388-9d92-bf0706b13a0c.jpg"
+        "cover_art_id": "a15abf57-b4f5-4388-9d92-bf0706b13a0c.jpg",
+        "updated_at": "2026-11-11T00:42:13+00:00"
     },
     {
         "id": "3a53c292-b60c-41c6-8bdf-477e9cb1e91e",
@@ -86713,7 +86752,7 @@
         "official_en_link": "https://www.webtoons.com/en/fantasy/soul-cartel/list?title_no=72",
         "raw_link": "https://comic.naver.com/webtoon/list?titleId=423384",
         "cover_art_id": "d032f20f-b7af-4be7-82b7-45ef6f89ec4e.jpg",
-        "updated_at": "2026-04-11T18:27:16+00:00"
+        "updated_at": "2026-11-14T08:19:48+00:00"
     },
     {
         "id": "60508e0a-46eb-413e-b5c0-94da6b785fce",
@@ -86937,7 +86976,9 @@
     {
         "id": "09e0c4b7-7daf-4091-8b68-a2f61d6dacc9",
         "title": "You’re Under My Skin!",
-        "alt_titles": [],
+        "alt_titles": [
+            "You’re Under My Skin!"
+        ],
         "description": "Nuri hasn’t changed much since she was in elementary school. She still has a temper, she still lives in the same house, and she’s still tragically short. Her childhood friend Homil, however, has changed a lot. Several years after he moved away, Homil returns as Nuri’s neighbor and high school classmate. Now, he’s not quite the same boy Nuri used to know. Sure, he’s still an idiot and a good friend, but something feels different, and Nuri is all too aware of it in a more-than-friendly way. She might not be growing any taller, but maybe some weird feelings about Homil are growing inside of her…",
         "tags": [
             "Long Strip",
@@ -86947,12 +86988,13 @@
             "Web Comic",
             "Full Color"
         ],
-        "status": "ongoing",
+        "status": "completed",
         "year": 2021,
         "rating": "safe",
         "official_en_link": null,
         "raw_link": "https://www.lezhin.com/ko/comic/nuri",
-        "cover_art_id": "0622c337-775f-47ef-b33d-b7b674ee7d55.jpg"
+        "cover_art_id": "0622c337-775f-47ef-b33d-b7b674ee7d55.jpg",
+        "updated_at": "2026-11-11T22:46:40+00:00"
     },
     {
         "id": "78109cda-d748-44ed-8735-0f4da341bd95",
@@ -87890,7 +87932,8 @@
         "rating": "safe",
         "official_en_link": null,
         "raw_link": "https://webtoon.kakao.com/content/%ED%97%A4%EB%B8%90%EC%A6%88-%EC%86%8C%EC%9A%B8/1368",
-        "cover_art_id": "96bfb8a4-2290-4ae4-808b-250dfcb24b6d.jpg"
+        "cover_art_id": "96bfb8a4-2290-4ae4-808b-250dfcb24b6d.jpg",
+        "updated_at": "2026-11-14T08:17:45+00:00"
     },
     {
         "id": "b3ab6c31-8c6d-47df-a87e-815148754d10",
@@ -89225,12 +89268,13 @@
             "Mystery",
             "Full Color"
         ],
-        "status": "ongoing",
+        "status": "completed",
         "year": null,
         "rating": "safe",
         "official_en_link": null,
         "raw_link": "https://series.naver.com/comic/detail.nhn?productNo=5416978",
-        "cover_art_id": "cf6e9c34-5769-4a40-b21e-902654356adc.jpg"
+        "cover_art_id": "cf6e9c34-5769-4a40-b21e-902654356adc.jpg",
+        "updated_at": "2026-11-14T01:20:04+00:00"
     },
     {
         "id": "d2186d6a-a9d9-44ef-97a0-558ff1a7c2b9",
@@ -90816,6 +90860,7 @@
         "id": "bfdb387a-7b85-4107-9e1f-5b0d14a7d8bd",
         "title": "Regression of the Shattering Sword",
         "alt_titles": [
+            "Regression of the Shattering Sword",
             "Sword Breaker"
         ],
         "description": "The ability to perfectly copy martial arts, Superior Interior Power!\nQin Tianlang, who was branded as the \"World's Greatest Killer,\" met a miserable death because of this ability.\nWhen he woke up, he had possessed the body of his son, Nam Gungcheon, who had committed suicide three days ago.\nNam Gungcheon, who had been deeply despised because he was the son of the \"World's Greatest Killer\".\n\n\"This time, I will become the \"First Heavenly Dragon\" in my son's name and take revenge on the world.\"",
@@ -90827,15 +90872,15 @@
             "Adventure",
             "Wuxia",
             "Fantasy",
-            "Web Comic",
             "Full Color"
         ],
         "status": "completed",
         "year": 2023,
         "rating": "safe",
-        "official_en_link": null,
+        "official_en_link": "https://tapas.io/series/skill-breaker-of-the-namgung-family/info",
         "raw_link": "https://page.kakao.com/content/63092645",
-        "cover_art_id": "dd34e47c-08e7-48e2-a9ae-f7ead4ef4da7.jpg"
+        "cover_art_id": "dd34e47c-08e7-48e2-a9ae-f7ead4ef4da7.jpg",
+        "updated_at": "2026-11-11T22:56:38+00:00"
     },
     {
         "id": "84ed0cb4-f4aa-4f30-bd27-8b81e0f3f766",
@@ -107365,9 +107410,10 @@
         "id": "d36920a4-4984-4b0c-9524-8e575bd3c364",
         "title": "Sierra on Strike!",
         "alt_titles": [
-            "I Went on a Strike Because My Time Was Limited",
+            "Sierra on Strike!",
             "I'm Going on Strike Since I'm Terminally Ill",
-            "I Went on Strike Because It Was a Time Limit"
+            "I Went on Strike Because It Was a Time Limit",
+            "I Went on a Strike Because My Time Was Limited"
         ],
         "description": "As high society's most eligible lady, Sierra Fernein did whatever it took to please her family, despite their flagrant disregard for her. But upon discovering she has only a month left to live, she decides to go on strike from being a prim and proper lady and live life on her own terms. Shedding the Fernein name, she declares war on anyone who dares get in her way, including her family and a few pesky admirers. But with just 30 days left, can Sierra finally enjoy the life of her dreams?",
         "tags": [
@@ -107376,15 +107422,17 @@
             "Comedy",
             "Drama",
             "Fantasy",
+            "Web Comic",
             "Adaptation",
             "Full Color"
         ],
         "status": "completed",
         "year": 2022,
         "rating": "safe",
-        "official_en_link": null,
-        "raw_link": "https://page.kakao.com/home/시한부라서-파업했는데/59327375",
-        "cover_art_id": "130914b4-9ef4-49e7-aca7-070b298543f7.jpg"
+        "official_en_link": "https://tapas.io/series/sierra-on-strike/info",
+        "raw_link": "https://page.kakao.com/home/%EC%8B%9C%ED%95%9C%EB%B6%80%EB%9D%BC%EC%84%9C-%ED%8C%8C%EC%97%85%ED%96%88%EB%8A%94%EB%8D%B0/59327375",
+        "cover_art_id": "6cfd3911-ece9-48dc-9ef7-6f35070fffae.png",
+        "updated_at": "2026-11-11T05:52:00+00:00"
     },
     {
         "id": "0f35cc87-4d4f-4a66-a297-ebb74a21427a",
@@ -111688,7 +111736,8 @@
         "rating": "safe",
         "official_en_link": null,
         "raw_link": "https://www.dongmanmanhua.cn/BOY/bainianyouxi/list?title_no=1800",
-        "cover_art_id": "67152983-e2b8-4bea-9e13-ba51a3414730.jpg"
+        "cover_art_id": "67152983-e2b8-4bea-9e13-ba51a3414730.jpg",
+        "updated_at": "2026-11-14T08:17:19+00:00"
     },
     {
         "id": "d4c16e7c-6ece-4cb1-8d7d-d1aa7174969f",
@@ -131118,7 +131167,7 @@
         "official_en_link": "https://www.webtoons.com/en/fantasy/the-shepherd-wizard/list?title_no=10039",
         "raw_link": "https://comic.naver.com/webtoon/list?titleId=848349",
         "cover_art_id": "ba80ff50-42aa-413f-884e-b1cb1ed31084.jpg",
-        "updated_at": "2026-05-02T16:27:22+00:00"
+        "updated_at": "2026-11-09T19:31:08+00:00"
     },
     {
         "id": "8b51ad6d-cc21-4655-99eb-2f8d818f341f",
@@ -132482,7 +132531,7 @@
         "official_en_link": null,
         "raw_link": "https://twitter.com/agil548g6h6/status/1825040029934379249",
         "cover_art_id": "d3062d74-c619-46b0-bec8-c19f03ef81d7.jpg",
-        "updated_at": "2026-03-13T18:02:22+00:00"
+        "updated_at": "2026-11-13T05:40:12+00:00"
     },
     {
         "id": "c4a05c02-c63b-4281-b01f-0e81e1f0d0c6",
@@ -136613,7 +136662,7 @@
         "official_en_link": "https://manta.net/en/series/how-about-a-cosmic-horror-full-ver?seriesId=3749",
         "raw_link": "https://ridibooks.com/books/840071973",
         "cover_art_id": "d2f067f0-f604-4641-920e-45e2b45da51d.jpg",
-        "updated_at": "2026-04-18T04:02:32+00:00"
+        "updated_at": "2026-11-09T23:15:38+00:00"
     },
     {
         "id": "64a7069f-2415-4259-b9bc-3d5c67f61fc1",
@@ -140968,7 +141017,7 @@
         "official_en_link": "https://www.webtoons.com/en/romance/the-scandal-maker-has-returned/list?title_no=10201",
         "raw_link": "https://comic.naver.com/webtoon/list?titleId=849277",
         "cover_art_id": "9cbd5b97-108d-4786-babe-00cb38f6047f.jpg",
-        "updated_at": "2026-08-10T09:53:08+00:00"
+        "updated_at": "2026-11-09T23:14:03+00:00"
     },
     {
         "id": "2b4d30da-29b2-47a3-a3e4-b0fd4fdc7e1c",
@@ -141974,7 +142023,7 @@
         "official_en_link": "https://baiheverse.com/en/manhuas/jade-seduction-en",
         "raw_link": "https://manga.bilibili.com/detail/mc39411",
         "cover_art_id": "ff2120a9-7c21-40d5-b4b4-48d2dd12d21a.png",
-        "updated_at": "2026-10-20T13:25:05+00:00"
+        "updated_at": "2026-11-10T20:27:30+00:00"
     },
     {
         "id": "002c2771-bd22-4e89-a91d-74ebbc8bd811",
@@ -142416,9 +142465,9 @@
         "year": null,
         "rating": "safe",
         "official_en_link": null,
-        "raw_link": "https://webtoon.kakao.com/content/그래서-아내는-누가-죽인-건데/4228",
+        "raw_link": "https://webtoon.kakao.com/content/%EA%B7%B8%EB%9E%98%EC%84%9C-%EC%95%84%EB%82%B4%EB%8A%94-%EB%88%84%EA%B0%80-%EC%A3%BD%EC%9D%B8-%EA%B1%B4%EB%8D%B0/4228",
         "cover_art_id": "e363a958-8543-43c2-9f5d-c1ea5c2794cb.jpg",
-        "updated_at": "2026-07-28T01:58:19+00:00"
+        "updated_at": "2026-11-10T19:00:55+00:00"
     },
     {
         "id": "b5f769f9-d08c-475f-807e-a3a727b0e233",
@@ -142632,7 +142681,7 @@
         "id": "3c9b759d-cd9c-49fd-8b98-47ce98efa494",
         "title": "Days of Our Love",
         "alt_titles": [
-            "Sijeo-yeon-ae",
+            "Days of Our Love",
             "Love From That Time",
             "Romance of the Days",
             "Bygone Love",
@@ -142654,7 +142703,7 @@
         "official_en_link": "https://manta.net/en/series/days-of-our-love-full-ver?seriesId=4054",
         "raw_link": "https://ridibooks.com/books/1434021701",
         "cover_art_id": "3f9bda56-03b9-4627-8b91-d26c9863e15b.jpg",
-        "updated_at": "2026-05-31T21:43:07+00:00"
+        "updated_at": "2026-11-11T02:28:32+00:00"
     },
     {
         "id": "caa93ac7-5c0c-44af-af9b-ebf88a703599",
@@ -144204,13 +144253,13 @@
             "Supernatural",
             "Mystery"
         ],
-        "status": "ongoing",
+        "status": "completed",
         "year": 2025,
         "rating": "safe",
         "official_en_link": null,
         "raw_link": "https://manga.bilibili.com/m/detail/mc36541",
         "cover_art_id": "8657a4e8-f3cc-407e-804e-4d56c3a4e333.png",
-        "updated_at": "2026-06-10T15:38:42+00:00"
+        "updated_at": "2026-11-09T08:52:59+00:00"
     },
     {
         "id": "df78dccf-f311-4ad8-a9c1-221a772da352",
@@ -144442,13 +144491,15 @@
     },
     {
         "id": "1c54c9c2-462a-4735-a1bb-a430656bb725",
-        "title": "Even If I Keep Spending, Money Keeps Piling Up",
+        "title": "Richer with Every Click",
         "alt_titles": [
+            "Richer with Every Click",
             "Even If I Keep Spending, Money Keeps Piling Up"
         ],
         "description": "In an era where youth unemployment hits 1 million, Jung Jinho — jobless, zero qualifications.\n\"Come work at my company.\"\nAn unexpected offer from his own game's guild master — now a securities CEO — throws him into the real world!\nOne click of the mouse. Hundreds of millions move.\nThe legend of the mad stock genius — begins now!",
         "tags": [
             "Long Strip",
+            "Office Workers",
             "Drama",
             "Fantasy",
             "Adaptation",
@@ -144457,10 +144508,10 @@
         "status": "ongoing",
         "year": 2026,
         "rating": "safe",
-        "official_en_link": null,
+        "official_en_link": "https://www.webtoons.com/en/drama/richer-with-every-click/list?title_no=11560",
         "raw_link": "https://comic.naver.com/webtoon/list?titleId=851687",
         "cover_art_id": "94285982-e4d9-436a-ac04-0d496efa5315.jpg",
-        "updated_at": "2026-08-16T22:15:43+00:00"
+        "updated_at": "2026-11-09T07:51:43+00:00"
     },
     {
         "id": "e9188a13-ae35-409f-990a-3cb698356bde",
@@ -144578,7 +144629,7 @@
         "official_en_link": null,
         "raw_link": "https://series.naver.com/comic/detail.series?productNo=14200331",
         "cover_art_id": "db03dd8f-b7fa-41e8-b520-a8d2572f61b7.png",
-        "updated_at": "2026-06-18T17:18:40+00:00"
+        "updated_at": "2026-11-09T21:53:48+00:00"
     },
     {
         "id": "673b0127-465e-43fb-85fe-102f2fdff0ad",
@@ -144620,7 +144671,7 @@
         "official_en_link": "https://www.webtoons.com/en/action/the-sword-eating-swordmaster/list?title_no=9841",
         "raw_link": "https://comic.naver.com/webtoon/list?titleId=845918",
         "cover_art_id": "f23a8b31-7e3e-441a-8e54-b45d37fbdaf4.jpg",
-        "updated_at": "2026-09-07T23:18:51+00:00"
+        "updated_at": "2026-11-09T21:52:43+00:00"
     },
     {
         "id": "fc4b5b0b-985e-4be2-aa6b-feedf3d6432f",
@@ -147942,7 +147993,7 @@
         "official_en_link": "https://manta.net/en/series/always-winter-full-ver?seriesId=3332",
         "raw_link": "https://www.bomtoon.com/detail/metatoon011",
         "cover_art_id": "ad31879a-356e-4831-a3b4-6173e3738958.jpg",
-        "updated_at": "2026-07-30T03:32:05+00:00"
+        "updated_at": "2026-11-09T21:44:46+00:00"
     },
     {
         "id": "366e489f-2aa9-4dd4-a06b-5fdf394b1737",
@@ -148511,18 +148562,18 @@
     },
     {
         "id": "db4fe76e-560d-4559-a1db-409b4236ee39",
-        "title": "My Slain Dragon Bride",
+        "title": "I Married the Dragon I Killed",
         "alt_titles": [
-            "My Slain Dragon Bride",
             "I Married the Dragon I Killed",
+            "My Slain Dragon Bride",
             "Naega Jugin Deuraegon-gwa Gyeolhonhaetda"
         ],
         "description": "The 9th Circle, a realm spoken of as that of a demigod. The final key to it was the heart of the Red Dragon, Valdrova.\n\n“To think my own fiancée would come to take my life.”\n\nFor some reason, Valdrova surrendered his heart willingly, without offering any resistance.\n\n\"...What is this feeling? Why does it leave such a bitter aftertaste?\"\n\nAh, I saw it. Valdrova’s deep, ancient despair—a despair that my petty hatred couldn't even begin to compare to.",
         "tags": [
             "Action",
             "Long Strip",
+            "Romance",
             "Comedy",
-            "Harem",
             "Fantasy",
             "Monster Girls",
             "Adaptation",
@@ -148531,10 +148582,10 @@
         "status": "ongoing",
         "year": 2026,
         "rating": "safe",
-        "official_en_link": null,
+        "official_en_link": "https://www.webtoons.com/en/fantasy/i-married-the-dragon-i-killed/list?title_no=11353",
         "raw_link": "https://comic.naver.com/webtoon/list?titleId=852628",
         "cover_art_id": "580415ef-fd44-4779-ae8c-161abde4e191.jpg",
-        "updated_at": "2026-11-04T07:38:36+00:00"
+        "updated_at": "2026-11-09T07:56:58+00:00"
     },
     {
         "id": "24ffc1fc-896e-4eca-b41d-6fe98ccd2ad6",
@@ -148803,7 +148854,6 @@
             "Action",
             "Long Strip",
             "Fantasy",
-            "Web Comic",
             "Full Color"
         ],
         "status": "ongoing",
@@ -148812,7 +148862,7 @@
         "official_en_link": "https://www.webtoons.com/en/action/the-necromancer-of-the-renowned-swordmaster-family/list?title_no=10481",
         "raw_link": "https://comic.naver.com/webtoon/list?titleId=850499",
         "cover_art_id": "c5602400-97fb-4128-b515-0f64c4774eb8.png",
-        "updated_at": "2026-10-13T18:03:33+00:00"
+        "updated_at": "2026-11-11T22:58:11+00:00"
     },
     {
         "id": "d0f9c487-c4c4-4aff-b4b8-ee83c3f1027a",
@@ -149348,7 +149398,7 @@
         "official_en_link": null,
         "raw_link": "https://ridibooks.com/books/4946000485",
         "cover_art_id": "db6d1385-9551-4bbd-9661-a737c870c731.jpg",
-        "updated_at": "2026-07-22T16:43:59+00:00"
+        "updated_at": "2026-11-09T21:46:45+00:00"
     },
     {
         "id": "1a165118-0e62-467b-89f8-ca3bf7c9c248",
@@ -152430,7 +152480,7 @@
         "official_en_link": null,
         "raw_link": "https://comic.naver.com/webtoon/list?titleId=851841",
         "cover_art_id": "8c802856-b8b1-4e12-92de-580a2ad0c266.png",
-        "updated_at": "2026-08-28T17:30:09+00:00"
+        "updated_at": "2026-11-09T20:43:06+00:00"
     },
     {
         "id": "63ed9001-4dda-4050-a4ef-3c76bf213417",
@@ -153324,7 +153374,7 @@
         "official_en_link": null,
         "raw_link": "https://page.kakao.com/content/70418935",
         "cover_art_id": "f621b9c4-f692-47dd-a967-2482e0830ebd.png",
-        "updated_at": "2026-10-05T11:41:50+00:00"
+        "updated_at": "2026-11-09T20:39:57+00:00"
     },
     {
         "id": "9c0cd125-e1e5-4b67-8cbe-5bb25f36d838",
@@ -153423,7 +153473,7 @@
         "official_en_link": "https://www.tappytoon.com/en/book/reeling-in-the-male-lead",
         "raw_link": "https://ridibooks.com/books/4799000630",
         "cover_art_id": "58cdd308-0f1f-4179-b11f-5bd5d4775332.jpg",
-        "updated_at": "2026-08-31T10:53:08+00:00"
+        "updated_at": "2026-11-09T20:42:55+00:00"
     },
     {
         "id": "bc890658-888f-41b1-a333-07cb5f5f3625",
@@ -153751,7 +153801,7 @@
         "official_en_link": "https://www.webtoons.com/en/action/the-martial-genius-who-remembers-everything/list?title_no=10738",
         "raw_link": "https://comic.naver.com/webtoon/list?titleId=849611",
         "cover_art_id": "879ee636-0691-437e-a7bd-293467cae9a5.jpg",
-        "updated_at": "2026-10-13T18:04:19+00:00"
+        "updated_at": "2026-11-11T18:21:27+00:00"
     },
     {
         "id": "b291bdaa-47b8-49a2-84a8-a0f7f5bb324c",
@@ -155744,7 +155794,7 @@
         "official_en_link": "https://manta.net/en/series/only-one-tomorrow?seriesId=2126",
         "raw_link": "https://ridibooks.com/books/4116001726",
         "cover_art_id": "b5561dec-7c11-41ea-a00c-324ec7bab602.jpg",
-        "updated_at": "2026-10-17T15:04:02+00:00"
+        "updated_at": "2026-11-10T18:59:17+00:00"
     },
     {
         "id": "6742e747-8ada-4d38-89fb-ed51e52b5df4",
@@ -156297,7 +156347,7 @@
         "official_en_link": "https://www.lezhinus.com/en/comic/saved_haze",
         "raw_link": null,
         "cover_art_id": "ce42fe89-a77c-4313-8eaa-a44424ef36d4.jpg",
-        "updated_at": "2026-11-03T20:10:30+00:00"
+        "updated_at": "2026-11-10T18:58:59+00:00"
     },
     {
         "id": "ef26fdab-b97b-4e24-9ac2-66c4bb42bd7b",
@@ -156413,7 +156463,7 @@
         "official_en_link": null,
         "raw_link": "https://comic.naver.com/webtoon/list?titleId=851642",
         "cover_art_id": "5e337a09-987f-43d2-9f4f-e30f50ad3938.jpg",
-        "updated_at": "2026-11-03T05:25:11+00:00"
+        "updated_at": "2026-11-10T18:59:04+00:00"
     },
     {
         "id": "de717ea3-64e2-4293-84e5-91e7267eb03c",
@@ -156528,7 +156578,7 @@
         "official_en_link": null,
         "raw_link": "https://www.mrblue.com/webtoon/wt_000078481",
         "cover_art_id": "d0c7a1fa-8a84-4dd2-b68a-88c0b6875964.jpg",
-        "updated_at": "2026-11-07T17:24:36+00:00"
+        "updated_at": "2026-11-10T18:58:52+00:00"
     },
     {
         "id": "7891322d-5c78-4b26-aa08-c040a20f01f3",
@@ -156547,7 +156597,7 @@
         "official_en_link": null,
         "raw_link": "https://www.lezhin.com/ko/comic/m_inwindow",
         "cover_art_id": "6bb3453d-e1de-4b97-856f-54cc0e709a77.jpg",
-        "updated_at": "2026-11-07T17:03:44+00:00"
+        "updated_at": "2026-11-10T18:58:52+00:00"
     },
     {
         "id": "ec07da0c-1ad6-4b2e-9d25-d1f7b5151f14",
@@ -156594,7 +156644,7 @@
         "official_en_link": "https://baiheverse.com/en/manhuas/remaking-of-the-unforgotten-love-en",
         "raw_link": "https://manga.bilibili.com/m/detail/mc39227",
         "cover_art_id": "cda99876-d4ff-4aee-aa71-ab4d0d9d1022.png",
-        "updated_at": "2026-11-07T00:49:56+00:00"
+        "updated_at": "2026-11-10T18:58:55+00:00"
     },
     {
         "id": "cec23b5f-1d08-47e1-88cf-7a624f9108ed",
@@ -156618,7 +156668,7 @@
         "official_en_link": null,
         "raw_link": "https://manga.bilibili.com/detail/mc38888",
         "cover_art_id": "2781d4ab-8184-40bb-8365-e7994bc33c56.jpg",
-        "updated_at": "2026-11-07T00:49:31+00:00"
+        "updated_at": "2026-11-10T18:59:11+00:00"
     },
     {
         "id": "1620506f-0d5f-4bda-9ad4-195b407d8f32",
@@ -156774,5 +156824,530 @@
         "raw_link": "https://series.naver.com/comic/detail.series?productNo=5427773",
         "cover_art_id": "9e3c9ce3-27c5-4530-822d-5758e6f4fbe5.jpg",
         "updated_at": "2026-11-02T18:23:35+00:00"
+    },
+    {
+        "id": "f84a6a3e-cd2d-4bc9-ae0c-d70df7af0270",
+        "title": "我的召唤物全是SSS级天赋",
+        "alt_titles": [],
+        "description": "",
+        "tags": [],
+        "status": "ongoing",
+        "year": 2026,
+        "rating": "safe",
+        "official_en_link": null,
+        "raw_link": null,
+        "cover_art_id": "c688b648-1e91-4079-8cf2-fa37e3694811.jpg",
+        "updated_at": "2026-11-16T05:07:52+00:00"
+    },
+    {
+        "id": "d8817a99-a04a-4393-a50b-895184368128",
+        "title": "All My Summons Have SSS-Rank Talents",
+        "alt_titles": [
+            "All My Summons Have SSS-Rank Talents"
+        ],
+        "description": "A hundred years ago, the world underwent a massive transformation, ushering humanity into the Age of Class Awakening.\n\nChen Lin awakened as a Summoner, only to summon a seemingly powerless newborn beast, making him the laughingstock of everyone around him.\n\nHowever, what no one knew was that every single one of his summons possessed extraordinary SSS-rank talents!\n\nNot only could they grow at an astonishing rate, but they could also transform into battle armor and merge with him, allowing them to fight as one!\n\nWith his summons evolving at breakneck speed, Chen Lin sets out on an unstoppable journey, crushing every enemy in his path and conquering countless worlds!",
+        "tags": [
+            "Action",
+            "Long Strip",
+            "Fantasy",
+            "Web Comic",
+            "Full Color"
+        ],
+        "status": "ongoing",
+        "year": 2026,
+        "rating": "safe",
+        "official_en_link": null,
+        "raw_link": "https://www.kuaikanmanhua.com/web/topic/27864/",
+        "cover_art_id": "f88f1a05-b437-4ec6-952d-bbd729a5c16e.jpg",
+        "updated_at": "2026-11-16T05:04:31+00:00"
+    },
+    {
+        "id": "01235603-c7b7-45a1-b709-1021de7a4b7f",
+        "title": "Lucky In Love",
+        "alt_titles": [
+            "Lucky In Love"
+        ],
+        "description": "・⌗ ┊ ꒰ Lucky In Love ꒱.\n\n𐔌 Stepping in a puddle, slipping and falling, getting pooped on by a bird, Hwibum seems to attract misfortune like a magnet. Universally acknowledged as the unluckiest guy on Earth, he finds himself partnered with Yeonwoo, a student with the gloomiest aura he’s ever seen, for a group project. Initially attributing it to his typical luck, Hwibum is surprised when Yeonwoo not only takes on the project single-handedly but also brings an unexpected twist to Hwibum's fortune. As Hwibum starts to revel in his newfound luck, he dismisses the subtle signs of Yeonwoo's seemingly growing obsession. Is Hwibum truly starting to turn his luck around with this relationship, or is there more to Yeonwoo's fixation than meets the eye ? კ\n⤷ ゛Lezhin  ˎˊ˗",
+        "tags": [
+            "Romance",
+            "Comedy",
+            "Boys' Love",
+            "Drama",
+            "Web Comic"
+        ],
+        "status": "completed",
+        "year": 2023,
+        "rating": "erotica",
+        "official_en_link": "https://www.lezhinus.com/en/comic/luckylove",
+        "raw_link": null,
+        "cover_art_id": "3f50bb4e-d9a5-423a-b91b-ef1087c80345.jpg",
+        "updated_at": "2026-11-14T21:00:18+00:00"
+    },
+    {
+        "id": "ba394fd1-8f9e-41ef-a046-0545eee96845",
+        "title": "Sorry, but I'm Normal",
+        "alt_titles": [
+            "Sorry, but I'm Normal",
+            "I'm Sorry But I'm An Original Person",
+            "I'm Sorry, But I'm A Regular Person",
+            "I'm Sorry, But I'm A Normal Person",
+            "Sorry, But I Am Just a Normie"
+        ],
+        "description": "Woo Yeonhee is the number one hunter in the world who can kill hordes of monsters singlehandedly, but she has one problem. She doesn't want anyone to know! To live a normal life, she makes sure to hide her face when she enters dimensional gates and clears dungeons. But when her cover gets blown one day, she becomes the center of a bidding war among the world's top guilds. As she goes on more perilous missions with her identity exposed, she wonders if she'll ever get to live a normal life again.",
+        "tags": [
+            "Action",
+            "Long Strip",
+            "Romance",
+            "Comedy",
+            "Fantasy",
+            "Web Comic",
+            "Adaptation",
+            "Full Color"
+        ],
+        "status": "hiatus",
+        "year": null,
+        "rating": "safe",
+        "official_en_link": "https://tapas.io/series/sorry-but-im-normal/info",
+        "raw_link": "https://page.kakao.com/content/61701680",
+        "cover_art_id": "1bb32b2b-83ea-4670-b1a4-305cd5f73ff3.jpg",
+        "updated_at": "2026-11-14T06:50:09+00:00"
+    },
+    {
+        "id": "ea9cc44b-8cdd-4311-af62-a20a20afdb75",
+        "title": "One Day, My Sister Died",
+        "alt_titles": [
+            "One Day, My Sister Died"
+        ],
+        "description": "After her sister turns up dead as the latest bride of a monstrous, exiled prince, Louanne is assigned to take her place and hopes to uncover the truth. The prince initially refuses her, but with her magical powers, she begins to heal his pain each night while concealing her own. Meanwhile, her evil uncle, who took advantage of her ability in order to run a medical scheme at home, begins to crumble. Has Louanne truly escaped her cursed family, or is she stepping into something darker at Sable Manor?",
+        "tags": [
+            "Long Strip",
+            "Romance",
+            "Drama",
+            "Fantasy",
+            "Web Comic",
+            "Mystery",
+            "Adaptation",
+            "Full Color"
+        ],
+        "status": "ongoing",
+        "year": 2025,
+        "rating": "safe",
+        "official_en_link": "https://www.webtoons.com/en/drama/one-day-my-sister-died/list?title_no=8945",
+        "raw_link": "https://comic.naver.com/webtoon/list?titleId=840169",
+        "cover_art_id": "b941aa4b-0c1a-42e4-92f4-c2c3001fcb8c.jpg",
+        "updated_at": "2026-11-13T19:25:36+00:00"
+    },
+    {
+        "id": "ff594e5d-827c-416b-a9b5-6cfcd798f404",
+        "title": "Reincarnated as My Husband's Mistress",
+        "alt_titles": [
+            "Reincarnated as My Husband's Mistress",
+            "Describe Your Feeling When Being Reincarnated as Your Husband’s Mistress"
+        ],
+        "description": "Adrienne Trovica, the sole Grand Duchess of the Rhonta Empire, suddenly dies from a seizure and wakes up in the body of Countess Bleiah Acacia, who looks exactly like her. As it turns out, Bleiah is no ordinary woman. She was the mistress of Adrienne’s loving husband, Noevian Trovica. Adrienne, shocked by the news, attends her funeral as Bleiah to confirm the rumor. To her surprise, she sees a man crying for her at her grave. Who is this mystery man, and was everything that she knew about her husband a lie?",
+        "tags": [
+            "Long Strip",
+            "Romance",
+            "Drama",
+            "Fantasy",
+            "Web Comic",
+            "Adaptation",
+            "Full Color"
+        ],
+        "status": "ongoing",
+        "year": 2024,
+        "rating": "safe",
+        "official_en_link": "https://www.webtoons.com/en/romance/reincarnated-as-my-husbands-mistress/list?title_no=6669",
+        "raw_link": "https://comic.naver.com/webtoon/list?titleId=822208",
+        "cover_art_id": "7aac9de4-7647-4034-be68-c30aec773578.jpg",
+        "updated_at": "2026-11-13T06:05:27+00:00"
+    },
+    {
+        "id": "3b4291de-cf7f-4ba4-b296-024b6aca9b44",
+        "title": "Hello, Little Griffin!",
+        "alt_titles": [
+            "Hello, Little Griffin!",
+            "Hello, Griffin the Fluffy Bird!",
+            "Hello, Griffin the Squinty-Eyed!"
+        ],
+        "description": "26-year old Hansol's finally got a place of his own! But on moving day, he opens the door to find an unexpected roommate: a little white griffin. Where did it come from? Is it lost? But just look at those fluffy bird paws and cute kitty toe beans! Maybe he can stay, just for a while!",
+        "tags": [
+            "Long Strip",
+            "Comedy",
+            "Fantasy",
+            "Web Comic",
+            "Full Color"
+        ],
+        "status": "ongoing",
+        "year": 2025,
+        "rating": "safe",
+        "official_en_link": "https://www.webtoons.com/en/slice-of-life/hello-little-griffin/list?title_no=8948",
+        "raw_link": "https://comic.naver.com/webtoon/list?titleId=840358",
+        "cover_art_id": "4cc88baa-358c-43f4-89d8-a20ccfe8529f.jpg",
+        "updated_at": "2026-11-13T00:40:23+00:00"
+    },
+    {
+        "id": "d4768277-3f11-4116-afe6-87114ba3d088",
+        "title": "The Snake and the Flower",
+        "alt_titles": [
+            "The Snake and the Flower",
+            "Do Snakes Eat Flowers?"
+        ],
+        "description": "Long ago, an emperor suddenly decided to execute the members of his court. Only after being offered a girl named Aehwa, did the emperor’s rampage stop. The emperor cherishes his “flower” dearly. When Aehwa expresses an interest in music, the Emperor makes Harang Kang her personal court musician. However, the emperor decreed that only he can lay eyes on Aehwa and has Harang’s eyes destroyed. After finding out the true cause of his father’s death, Harang swears revenge on both Aehwa and the Emperor. In this twisted realm of snakes and flowers, who will prevail?",
+        "tags": [
+            "Historical",
+            "Long Strip",
+            "Romance",
+            "Drama",
+            "Web Comic",
+            "Full Color"
+        ],
+        "status": "completed",
+        "year": null,
+        "rating": "safe",
+        "official_en_link": "https://www.webtoons.com/en/historical/the-snake-and-the-flower/list?title_no=2619",
+        "raw_link": "https://comic.naver.com/webtoon/list.nhn?titleId=763851&page=2",
+        "cover_art_id": "072157cd-441d-4cf7-ac6a-2f3837f2a14c.jpg",
+        "updated_at": "2026-11-12T06:43:35+00:00"
+    },
+    {
+        "id": "0ff067de-2abb-424c-ac6a-ec6463fbdaa7",
+        "title": "Luoxiaohei",
+        "alt_titles": [],
+        "description": "The story of Luoxiaohei",
+        "tags": [
+            "Animals",
+            "Web Comic",
+            "Slice of Life",
+            "Full Color"
+        ],
+        "status": "ongoing",
+        "year": null,
+        "rating": "safe",
+        "official_en_link": null,
+        "raw_link": "https://www.u17.com/comic/18383.html",
+        "cover_art_id": "3e63789b-e885-4eb0-8070-641a17263b6e.png",
+        "updated_at": "2026-11-12T06:22:29+00:00"
+    },
+    {
+        "id": "c8463db1-7420-4f8d-9bd6-6b1cef009670",
+        "title": "Two Sions",
+        "alt_titles": [
+            "Du Myongi Sion"
+        ],
+        "description": "Daeho, who has a crush on his friend 'Sion', decides to be courageous and confess to Sion. But then Sion sneers at Daeho's confession which leads to the start of a violent relationship\nAfter being hurt by Sion, Daeho feels devastated by the book he was encouraged by to confess... But right at that moment, a strange light emanates from the book and takes Daeho to another world.",
+        "tags": [
+            "Long Strip",
+            "Boys' Love",
+            "Sexual Violence",
+            "Isekai",
+            "Fantasy",
+            "Web Comic",
+            "Full Color"
+        ],
+        "status": "completed",
+        "year": 2021,
+        "rating": "erotica",
+        "official_en_link": null,
+        "raw_link": "https://www.bomtoon.com/comic/ep_list/two_si_on/?p_id=tw",
+        "cover_art_id": "c041d026-2eeb-4f54-a7cf-e5463a82af92.jpg",
+        "updated_at": "2026-11-12T00:02:13+00:00"
+    },
+    {
+        "id": "a48e31b5-f347-43f4-8162-773995a4465f",
+        "title": "Penthouse XXX",
+        "alt_titles": [],
+        "description": "Siyeon, a contract killer, has declared a boycott on men after being screwed over by his ex. That is, until he moves into a penthouse owned by Taekyung, a rich heir with killer looks. Contrary to first impressions, there’s more to Taekyung than his party animal persona, and there’s more to Siyeon than the cool, collected facade he puts on. The two can’t quite figure each other out…and yet are instinctively drawn to each other.",
+        "tags": [
+            "Action",
+            "Romance",
+            "Boys' Love",
+            "Web Comic",
+            "Supernatural",
+            "Full Color"
+        ],
+        "status": "completed",
+        "year": null,
+        "rating": "erotica",
+        "official_en_link": null,
+        "raw_link": "https://www.lezhin.com/ko/comic/xxx",
+        "cover_art_id": "c72ea51d-f0ea-4674-9f75-533ad943ac6c.jpg",
+        "updated_at": "2026-11-11T23:28:18+00:00"
+    },
+    {
+        "id": "8aa7cf2a-dfd2-40dd-9aa0-f1e805847998",
+        "title": "Sixth Sense Kiss",
+        "alt_titles": [
+            "Sixth Sense Kiss",
+            "第六感之吻"
+        ],
+        "description": "Yesul Hong has a secret -- when she kisses someone, she can see flashes of their future. It’s hard to believe she’s ever met the right guy when she can’t even see herself in their destiny. She doesn’t get much use out of her ability until one day, when she accidentally kisses her evil boss, Minhu Cha, who’s got a secret of his own. To her utter shock, she sees a vision of herself… in bed with him! As if that’s not confusing enough, she shows up to work the next day to find out that her first love has been hired to work in her department. Will she be able to survive working with the man she wished had been her destiny and the man she’s destined to be with?",
+        "tags": [
+            "Thriller",
+            "Long Strip",
+            "Romance",
+            "Comedy",
+            "Office Workers",
+            "Web Comic",
+            "Supernatural",
+            "Adaptation",
+            "Full Color"
+        ],
+        "status": "completed",
+        "year": 2021,
+        "rating": "suggestive",
+        "official_en_link": "https://www.webtoons.com/en/romance/sixth-sense-kiss/list?title_no=2921",
+        "raw_link": "https://comic.naver.com/webtoon/list?titleId=770964",
+        "cover_art_id": "99afb0b2-87ec-44b1-a3ed-0ac804c9372f.jpg",
+        "updated_at": "2026-11-11T22:01:08+00:00"
+    },
+    {
+        "id": "c5f85843-e867-4ce2-9d2d-b9e88c95000a",
+        "title": "I Spread Immortality All Over the World",
+        "alt_titles": [
+            "I Spread Immortality All Over the World"
+        ],
+        "description": "\"Ding! There are still ten years left before the recovery of the monsters!\" Su Yang listened to the voice in his ear with a very serious expression. He knew that there were only ten years left before the monsters invaded, but now, the whole world is full of ordinary people. There is no power to bind chickens. Ten years later, human beings can't prevent the recovery of demons at all. Fortunately, he awakened the system: \"Popularize the method of cultivating immortals to the whole world!\" He opened a small shop where he sold various methods of cultivating immortals. \"Tathagata God's Palm\", \"Prajna Divine Art\", \"Red Dust Sword Jue\"... The store also sells various elixir and elixir, 'Building Foundation Pill', 'Longevity Pill', 'Sura Pill'... The store also sells countless engraved formations, 'Big Zhou Tianzhen', 'Little Star Douzhen', 'Eighteen Arhats'... But the point is, there are no customers in his shop! !",
+        "tags": [
+            "Thriller",
+            "Action",
+            "Long Strip",
+            "Martial Arts",
+            "Adventure",
+            "Magic",
+            "Wuxia",
+            "Isekai",
+            "Medical",
+            "Fantasy",
+            "Supernatural",
+            "Full Color",
+            "Tragedy"
+        ],
+        "status": "cancelled",
+        "year": 2023,
+        "rating": "safe",
+        "official_en_link": null,
+        "raw_link": "https://manga.bilibili.com/detail/mc32533",
+        "cover_art_id": "ac8e51b3-6d07-4ab1-86fd-2e0570bde21b.jpg",
+        "updated_at": "2026-11-11T21:55:50+00:00"
+    },
+    {
+        "id": "ff8e9684-a1d8-487c-83e8-13f5c249df3b",
+        "title": "Dear My Beloved Wolf",
+        "alt_titles": [
+            "Dear My Beloved Wolf"
+        ],
+        "description": "Shyla accepts an arranged marriage to escape her father and travels to the North, only to find that her legendary Black Wolf husband is a prickly little pup who can't even take human form! With Calleon intent on chasing her away, Shyla must stand her ground to achieve her goal of becoming the duchess.",
+        "tags": [
+            "Animals",
+            "Long Strip",
+            "Romance",
+            "Fantasy",
+            "Web Comic",
+            "Adaptation",
+            "Full Color"
+        ],
+        "status": "ongoing",
+        "year": 2025,
+        "rating": "safe",
+        "official_en_link": "https://manta.net/en/series/dear-my-beloved-wolf?seriesId=3741",
+        "raw_link": "https://ridibooks.com/books/6057000001",
+        "cover_art_id": "a5db4677-cf2e-4a69-8f7b-5a0922cb89c4.jpg",
+        "updated_at": "2026-11-11T19:25:40+00:00"
+    },
+    {
+        "id": "2e1b78e1-042c-4677-af09-99f028329c5a",
+        "title": "Monster Road",
+        "alt_titles": [
+            "Monster Road",
+            "Great Ape Soul"
+        ],
+        "description": "From the author & artist combo of Feng Shen Ji and Westward/Journey to the West, Great Ape Soul is a standalone previous-life story of Sun Wukong, set in the world of Monster Road in the events prior to Westward.",
+        "tags": [
+            "Monsters",
+            "Action",
+            "Long Strip",
+            "Martial Arts",
+            "Adventure",
+            "Wuxia",
+            "Fantasy",
+            "Supernatural",
+            "Full Color"
+        ],
+        "status": "completed",
+        "year": 2021,
+        "rating": "safe",
+        "official_en_link": null,
+        "raw_link": "https://www.kuaikanmanhua.com/web/topic/22694/",
+        "cover_art_id": "2c0eb911-44cb-4bd5-a247-b98b15d28c79.png",
+        "updated_at": "2026-11-11T17:30:38+00:00"
+    },
+    {
+        "id": "f17fa436-ca87-4c8d-93e9-36d86fd46d89",
+        "title": "Angelica: My Wife Has Changed",
+        "alt_titles": [
+            "Angelica: My Wife Has Changed"
+        ],
+        "description": "After years of unrequited love, Angelica finally marries Lord Dominic, but he remains cold and distant. To make matters worse, Angelica’s uncle selfishly betrays the family. As endless debt and sorrow pain the poor girl, she tragically decides to end it all... Yet, she somehow wakes up in the past, returning to the day she proposed to Dominic. Was it all a dream? One thing is clear—Angelica won’t commit the same mistakes again. “I don’t love you anymore, Dominic. Let’s break off the engagement!”",
+        "tags": [
+            "Long Strip",
+            "Romance",
+            "Drama",
+            "Fantasy",
+            "Web Comic",
+            "Adaptation",
+            "Full Color"
+        ],
+        "status": "completed",
+        "year": 2023,
+        "rating": "safe",
+        "official_en_link": "https://tapas.io/series/angelica-my-wife-has-changed/info",
+        "raw_link": "https://page.kakao.com/content/62606078",
+        "cover_art_id": "e15bf30a-e4f4-4d09-8e3f-0ec9a906f4c7.jpg",
+        "updated_at": "2026-11-11T02:42:21+00:00"
+    },
+    {
+        "id": "9e72477e-4182-45ce-9132-d4097952c2cf",
+        "title": "I Created a Harem by Accident!",
+        "alt_titles": [],
+        "description": "In a hardcore adult novel full of wicked villains and frustrating situations, Selena Crawford is the female lead who suffers endlessly. When a nameless actress wakes up as Selena, she is determined to use her wit and acting skills to stay away from the male lead and change her fate. But as she struggles to do so, it seems that even more possible love interests are drawn to her. Can she cleverly avoid the male lead and kick out the villains? Or will she just end up in a bigger mess?",
+        "tags": [
+            "Long Strip",
+            "Romance",
+            "Harem",
+            "Fantasy",
+            "Web Comic",
+            "Adaptation",
+            "Full Color"
+        ],
+        "status": "ongoing",
+        "year": 2023,
+        "rating": "safe",
+        "official_en_link": "https://tapas.io/series/i-created-a-harem-by-accident/info",
+        "raw_link": "https://page.kakao.com/content/62743260",
+        "cover_art_id": "fcd4331a-8fdb-421e-8b58-7c45f5813664.jpg",
+        "updated_at": "2026-11-11T02:31:52+00:00"
+    },
+    {
+        "id": "b77305f3-3b86-4ec4-bc77-994ed02dd850",
+        "title": "Lighting Store",
+        "alt_titles": [
+            "Lighting Store",
+            "Shop of the Lamp"
+        ],
+        "description": "At the end of a dark alley lies a store selling lights that is frequented by strange people. The owner of the store isn't at all surprised about their frequent visits, but he warns one of his regular customers – a girl who buys lightbulbs – to be careful of these people… What is it that has happened to them?",
+        "tags": [
+            "Ghosts",
+            "Long Strip",
+            "Web Comic",
+            "Supernatural",
+            "Full Color"
+        ],
+        "status": "completed",
+        "year": null,
+        "rating": "safe",
+        "official_en_link": null,
+        "raw_link": "https://page.kakao.com/home/%EC%A1%B0%EB%AA%85%EA%B0%80%EA%B2%8C/60957902/",
+        "cover_art_id": "ea5625b8-12b2-4ae4-849c-5a08bab5c8c3.jpg",
+        "updated_at": "2026-11-10T06:35:40+00:00"
+    },
+    {
+        "id": "ae8badd6-3899-404f-a29d-efc6172e0484",
+        "title": "Cupid Is Not in the Rehearsal Hall!",
+        "alt_titles": [
+            "Cupid Is Not in the Rehearsal Hall!",
+            "As You Love It"
+        ],
+        "description": "Ye Cishu, who is obsessed with acting but terrified of being on stage, encounters a strange young man named Ai Li during recruitment for the theater club. Ai Li claims to be the God of Love.\n\n Through a twist of fate, the two become bound together, and the contract stipulates that if they don’t fall in love, they will die!\n \nIn order to stay alive, Ye Cishu has no choice but to accept this strange deity into his life. But the sense of familiarity that seems to be engraved deep within their souls… perhaps it was already destined long, long ago…",
+        "tags": [
+            "Long Strip",
+            "Romance",
+            "Boys' Love",
+            "Fantasy",
+            "Supernatural"
+        ],
+        "status": "ongoing",
+        "year": 2026,
+        "rating": "safe",
+        "official_en_link": null,
+        "raw_link": "https://m.kuaikanmanhua.com/mobile/27857/list/",
+        "cover_art_id": "f5075bb2-170a-4383-b61d-3d92db5728c0.png",
+        "updated_at": "2026-11-10T00:04:29+00:00"
+    },
+    {
+        "id": "f79104d6-a3b5-46a4-914e-85a988949298",
+        "title": "Sisters at War",
+        "alt_titles": [
+            "Sister War"
+        ],
+        "description": "Two girls who wanted to be voted the best. «Principled» and «Ugly Ha-Ra», compete for the first and second place in the art school. A deadly war begins between the girls to become «true geniuses».",
+        "tags": [
+            "Thriller",
+            "Psychological",
+            "Long Strip",
+            "Romance",
+            "Drama",
+            "School Life",
+            "Web Comic",
+            "Full Color"
+        ],
+        "status": "ongoing",
+        "year": 2022,
+        "rating": "safe",
+        "official_en_link": "https://www.webtoons.com/en/drama/sisters-at-war/list?title_no=4940",
+        "raw_link": "https://comic.naver.com/webtoon/list?titleId=798664",
+        "cover_art_id": "262ecf73-d2d3-4f76-bdeb-02046260a766.jpg",
+        "updated_at": "2026-11-09T19:31:19+00:00"
+    },
+    {
+        "id": "627e6d82-767d-48f2-8321-a5470d7c0c63",
+        "title": "Chemistry",
+        "alt_titles": [
+            "Chemy",
+            "Chemie"
+        ],
+        "description": "Riddled with student loans and debt, Han Jungwoo is dead broke. When he loses all hope of finding a proper job, Jungwoo agrees to participate in a clinical trial and swallows AF-12, a pill that gives him knowledge about chemistry and the ability to see chemical particles. The company that made AF-12 even offers to hire him for a large sum of money... if he can keep his condition a secret. With this last chance to turn his life around, will Jungwoo accept the offer despite the challenges?",
+        "tags": [
+            "Sci-Fi",
+            "Long Strip",
+            "Drama",
+            "Fantasy",
+            "Web Comic",
+            "Slice of Life",
+            "Adaptation",
+            "Full Color"
+        ],
+        "status": "completed",
+        "year": 2022,
+        "rating": "safe",
+        "official_en_link": "https://tapas.io/series/chemistry-comic/info",
+        "raw_link": "https://page.kakao.com/home?seriesId=59470530",
+        "cover_art_id": "71d5adc3-8fbc-48b2-934b-18da42a72e93.jpg",
+        "updated_at": "2026-11-09T19:30:53+00:00"
+    },
+    {
+        "id": "505c3860-e8fe-4c63-80aa-0f0346a65a9b",
+        "title": "I Killed Him",
+        "alt_titles": [
+            "I Killed"
+        ],
+        "description": "\"You must never tell anyone. If you don't follow it, you die.\"\n\nKwon Soon-hyang, the owner of the building who suddenly murdered the tenant. Seven years later, he is killed by someone ahead of his surrender. Shin Yeo-ju, a detective who digs up a huge conspiracy and absurdity behind the death of Soon-hyang Kim, a lawyer who gives a clue to the case linked to the death of his own client.\n\nWhen you don't know who's your friend and who's your foe, who is the opponent behind all the incidents the two of them have to face?",
+        "tags": [
+            "Action",
+            "Long Strip",
+            "Comedy",
+            "Crime",
+            "Adventure",
+            "Drama",
+            "Police",
+            "Full Color"
+        ],
+        "status": "completed",
+        "year": 2021,
+        "rating": "safe",
+        "official_en_link": "https://tapas.io/series/i-killed-him/info",
+        "raw_link": "https://page.kakao.com/content/57521564",
+        "cover_art_id": "f2aee5ef-7b0e-4b5c-997c-bf27852b4bbb.jpg",
+        "updated_at": "2026-11-09T19:30:48+00:00"
     }
 ]
